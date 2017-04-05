@@ -7,7 +7,7 @@
 7. Type in: `docker images` to check if repository is created. It should show "dockergb/scadalts" on the list.
 8. To run Scada on Docker type in: 
 `docker run -it -p 81:8080 dockergb/scadalts /root/start.sh -t.sh`.
-9. Type in: `Get-NetIPAddress` and find IPAdrress for "DockerNAT" InterfaceAlias (You need new CLI window to do it).
+9. Type in: `Get-NetIPAddress` and find IPAdrress for "DockerNAT" InterfaceAlias (You need a new CLI window to do it).
 10. Type in docker IP adrress in the browser with port 81 and `/ScadaLTS/` sufix. Example:
 `http://10.0.75.2:81/ScadaLTS/`
 

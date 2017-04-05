@@ -8,4 +8,4 @@
 8. To run Scada on Docker type: `docker run -it -p 81:8080 dockergb/scadalts /root/start.sh -t.sh`.
 9. Type: `Get-NetIPAddress` and find IPAdrress for "DockerNAT" InterfaceAlias (You need new CLI window to do it).
 10. Type docker IP adrress in the browser with port 81 and `/ScadaLTS/` sufix. Example:
-'http://10.0.75.2:81/ScadaLTS/'
+`http://10.0.75.2:81/ScadaLTS/`

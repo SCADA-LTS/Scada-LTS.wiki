@@ -9,3 +9,4 @@
 9. Type: `Get-NetIPAddress` and find IPAdrress for "DockerNAT" InterfaceAlias (You need new CLI window to do it).
 10. Type docker IP adrress in the browser with port 81 and `/ScadaLTS/` sufix. Example:
 `http://10.0.75.2:81/ScadaLTS/`
+

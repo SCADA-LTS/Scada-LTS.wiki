@@ -1,0 +1,2 @@
+1. The conflicts solves the developer who merges to develop branch.
+2. How to solve conflicts [Resolving a merge conflict using the command line](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/)

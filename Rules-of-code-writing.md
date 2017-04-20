@@ -1,5 +1,5 @@
 1. First, create an issue on Github.
-2. Next post question for discussion on StackOverflow with tag (scadalts and design).
+2. Next post question for discussion on StackOverflow with tag scadalts.
 3. When you know how to solve the issue create branch according to the rule https://guides.github.com/introduction/flow/.
 4. Create pull request from your branch to develop branch.
 5. Commit code with resolved issue to your branch. 

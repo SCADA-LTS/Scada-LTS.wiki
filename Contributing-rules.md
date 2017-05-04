@@ -6,4 +6,5 @@
 6. Test your solution on docker dockergb/scadalts-dev.
 7. When you think your solution is working then add reviewers to pull request.
 8. Reviewers may write test scenario add test your solution than accept pull request and close issue.
-9. Finally, you merge accepted pull request to develop branch.
+9. Finally, pull request is merge to develop branch by Grzegorz Bylica
+

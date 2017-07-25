@@ -13,7 +13,7 @@ Instruction for Eclipse JEE IDE
 * Create a repository based on the URL option and login to your GitHub account.
 * When the project has loaded, install suggested Spring add-on to Eclipse.
 * After IDE restart, download required libraries ("seroUtils.jar") by running "get_seroUtils.sh" shell command.
-* For _Windows_ users download this library form [here](https://master.dl.sourceforge.net/project/scadabr/Dependency/seroUtils.jar) and move download file to **project_folder/WEB-INF/lib/**
+* For _Windows_ users download this library form [here](https://master.dl.sourceforge.net/project/scadabr/Dependency/seroUtils.jar) and move download file to **project_folder/WebContent/WEB-INF/lib/**
 * Open project properties and move to: _Properties>Java Build Path>Order and Export_ 
 * In this menu Select: Web App Libraries, EAR Libraries, Apache Tomcat v7.0, JRE System Library [jdk] to add to projects.
 * Make sure that seroUtils.jar has been correctly added, If in _"Libraries"_ tab this jar file is listed everything is ok, if not add to project.

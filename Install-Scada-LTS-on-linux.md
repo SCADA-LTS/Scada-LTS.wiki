@@ -13,10 +13,10 @@
 
 2. Preparation server.
 * download the news tomcat7 eg http://www-us.apache.org/dist/tomcat/tomcat-7/v7.0.81/bin/apache-tomcat-7.0.81.tar.gz
-* unzip to the directory you created "/opt/scadalts"
+* unzip to the directory that you created "/opt/scadalts"
 
 3. Preparation Scada-LTS.
-* download the news version http://scadalts.org/ScadaBR.war, http://scadalts.org/ScadaLTS.war or extract develop version from docker dockergb/scadalts-dev.
+* download the newest version of Scada-LTS http://scadalts.org/ScadaBR.war, http://scadalts.org/ScadaLTS.war or extract develop version from docker dockergb/scadalts-dev.
 * copy to the directory /opt/scadalts/tomcat../webapps
 
 ## Preparation to start

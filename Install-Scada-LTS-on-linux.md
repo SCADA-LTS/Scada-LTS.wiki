@@ -31,7 +31,7 @@
 
 ## Change config connect to database
 
-1. We have in /opt/scadalts/tomcat../conf/context.xml We may set config connect to database eg.
+1. We have /opt/scadalts/tomcat../conf/context.xml where We may set config connect to database eg.
 
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- The contents of this file will be loaded for each web application --><Context>

@@ -12,7 +12,7 @@
 * check version java - "java -version"
 
 2. Preparation server.
-* download the news tomcat7 eg http://www-us.apache.org/dist/tomcat/tomcat-7/v7.0.81/bin/apache-tomcat-7.0.81.tar.gz
+* download the latest tomcat7 eg http://www-us.apache.org/dist/tomcat/tomcat-7/v7.0.81/bin/apache-tomcat-7.0.81.tar.gz
 * unzip to the directory that you created "/opt/scadalts"
 * coppy mysql-connector: mysql-connector-java-3.1.8-bin.jar, mysql-connector-java-5.1.7-bin.jar, mysql-connector-java-5.1.38-bin.jar to "/opt/scadalts/tomcat../lib"
 

@@ -20,3 +20,4 @@
 7. To check logs from application type in `docker logs scada_dev`
 8. To stop Docker ScadaLTS container type in `docker container stop scada_dev`
 9. To start Docker ScadaLTS container type in `docker container start scada_dev`
+10. To connect started container: docker exec -it id-container /bin/bash

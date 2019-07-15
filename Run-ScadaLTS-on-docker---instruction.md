@@ -21,4 +21,4 @@
 8. To stop Docker ScadaLTS container type in `docker container stop scada_dev`
 9. To start Docker ScadaLTS container type in `docker container start scada_dev`
 10. To connect to the started container: docker exec -it id-container /bin/bash
-11. Open in webbrowser: http://localhost:81/ScadaLTS
+11. Open in webbrowser: `http://localhost:81/ScadaLTS`

@@ -1,12 +1,5 @@
-# Roadmap Scada-LTS 
-**Scada-LTS, version 0.0.7 release**
-The initial test release of new UI.
+# Scada-LTS Confluence Documentation 
+**Only for ScadaLTS-developers**
 
-The release included:
-- New Watch list
-- Rest API
-- Views Hierarchy
-
-We're planning 1st test release before end of the March 2017.
-
-![Scada-LTS Roadmap](https://cdn.rawgit.com/sdtabilit/Scada-LTS/ArkadiuszParafiniuk-patch-1/doc/scada_roadmap.svg)
+To organize the project there is a documentation that can be found on [Confluence](https://scada-lts.atlassian.net/wiki/spaces/APIDOC/overview).   
+There can be found Vue.js components documentation, how-to-use instructions and description of the REST API interfaces.

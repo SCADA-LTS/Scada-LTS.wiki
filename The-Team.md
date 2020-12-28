@@ -21,4 +21,4 @@ We work as a team day by day to improve the Scada-LTS project. We try to use the
 
 ## Contact
 - E-mail: [scada-lts@softq.pl](mailto:scada-lts@softq.pl)
-- Slack: [scadaLTS](scadalts.slack.com)
+- Slack: [scadaLTS](https://scadalts.slack.com/)

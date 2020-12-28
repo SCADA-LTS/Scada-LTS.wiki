@@ -18,3 +18,7 @@ We work together as Teal organisation where we treat each other equal. Our goal 
 
 ## About us
 We work as a team day by day to improve the Scada-LTS project. We try to use the cutting edge technologies to make the best user experience in this kind of application. If you noticed a problem send a message to us and we will try do our best to solve your issue.
+
+## Contact
+- E-mail: [scada-lts@softq.pl](mailto:scada-lts@softq.pl)
+- Slack: [scadaLTS](scadalts.slack.com)

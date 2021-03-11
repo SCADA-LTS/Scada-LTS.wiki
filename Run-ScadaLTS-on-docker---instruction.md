@@ -56,9 +56,13 @@ docker exec -it <container_name> bash
 All Scada-LTS versions are available from official [Scada-LTS Docker Hub](https://hub.docker.com/r/scadalts/scadalts/tags) profile. Next to the specific TAG there is a field with specific command with that tag to copy/paste. 
 
 ### Latest development version
-This image is labeled with **siv_dev** TAG. It contains the latest changes that has been made on the **develop branch** on the GitHub repository.
+This image is labeled with **siv_dev** TAG. It contains the latest changes that has been made on the **develop branch** on the GitHub repository.  
+Example:  
+`docker pull scadalts/scadalts:siv_dev`
 
 ### Specific feature version
-To check the specific feature build version just find the TAG that respond to the GitHub issue number. Image is an output of the Travis-CI build process. 
+To check the specific feature build version just find the TAG that respond to the GitHub issue number. Image is an output of the Travis-CI build process.  
+Example:  
+`docker pull scadalts/scadalts:1502`
 
 

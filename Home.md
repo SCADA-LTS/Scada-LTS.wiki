@@ -1,7 +1,36 @@
-![Scada-LTS logo](http://scada-lts.org/img/Scada-LTS.png)
+![Scada-LTS logo](https://yt3.ggpht.com/2V_jz6rC-_z3Ir1SL5_TctnE5HAbq_rWbF0PHSfRy3VXdwowrP2XEfTpAcr_VH1TUbzsWjUVWTs=w2120-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj)
 
-***
 Open Source project for Supervisory Control and Data Acquisiton system. It is an Web-based, multi-platform solution to build your own SCADA environment. 
+
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/SCADA-LTS/Scada-LTS?include_prereleases&label=Latest%20Scada-LTS%20release&style=for-the-badge)](https://github.com/SCADA-LTS/Scada-LTS/releases)
+![GitHub Release Date](https://img.shields.io/github/release-date/SCADA-LTS/Scada-LTS?style=for-the-badge)
+![GitHub](https://img.shields.io/github/license/SCADA-LTS/Scada-LTS?style=for-the-badge)
+[<img alt="Docker" src="https://img.shields.io/badge/Scadalts%20docker%20-%230db7ed.svg?&style=for-the-badge&logo=docker&logoColor=white"/>](https://hub.docker.com/r/scadalts/scadalts)
+[![Docker Image Size (tag)](https://img.shields.io/docker/image-size/scadalts/scadalts/siv_dev?color=%232496ed&label=Size&style=for-the-badge)](https://hub.docker.com/r/scadalts/scadalts)
+[<img alt="TravisCI" src="https://img.shields.io/badge/travisci%20-%232B2F33.svg?&style=for-the-badge&logo=travis&logoColor=white"/>](https://travis-ci.org/github/SCADA-LTS)
+
+
+### Social channels
+[<img alt="Youtube" src="https://img.shields.io/badge/Scada%20LTS%20-%23FF0000.svg?&style=for-the-badge&logo=YouTube&logoColor=white"/>](https://www.youtube.com/channel/UCpdS61DC09NDlA11k5lfriQ)
+[<img alt="Facebook" src="https://img.shields.io/badge/Facebook%20-%231877F2.svg?&style=for-the-badge&logo=Facebook&logoColor=white"/>](https://www.facebook.com/pg/ScadaLTS/posts/)
+[<img alt="Slack" src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white" />](https://scadalts.slack.com)
+[<img alt="Stack Overflow" src="https://img.shields.io/badge/-Stack%20overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white"/>](https://stackoverflow.com/questions/tagged/scadalts)
+
+### Available for
+<img alt="Windows 10" src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
+<img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
+<img alt="MacOS" src="https://img.shields.io/badge/MacOS-FFFFFF?style=for-the-badge&logo=apple&logoColor=black" />
+<img alt="Raspberry Pi" src="https://img.shields.io/badge/-Raspberry%20Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi"/>
+
+### Build on
+<img alt="GitHub" src="https://img.shields.io/badge/github%20-%23121011.svg?&style=for-the-badge&logo=github&logoColor=white"/>
+<img alt="Java" src="https://img.shields.io/badge/java-%23ED8B00.svg?&style=for-the-badge&logo=java&logoColor=white"/>
+<img alt="Spring" src="https://img.shields.io/badge/spring%20-%236DB33F.svg?&style=for-the-badge&logo=spring&logoColor=white"/>
+<img alt="Apache" src="https://img.shields.io/badge/apache%20-%23D42029.svg?&style=for-the-badge&logo=apache&logoColor=white"/>
+<img alt="Vue.js" src="https://img.shields.io/badge/vuejs%20-%2335495e.svg?&style=for-the-badge&logo=vue.js&logoColor=%234FC08D"/>
+<img alt="Mocha" src="https://img.shields.io/badge/-mocha-%238D6748?&style=for-the-badge&logo=mocha&logoColor=white"/>
+<img alt="MySQL" src="https://img.shields.io/badge/mysql-%2300f.svg?&style=for-the-badge&logo=mysql&logoColor=white"/>
+
 
 # Quick start
 The easiest way to start is launch the Scada-LTS Docker image using the [instruction](https://github.com/SCADA-LTS/Scada-LTS/wiki/Run-ScadaLTS-on-docker---instruction). You can find the official Docker Images on the our [Docker Hub repository](https://hub.docker.com/r/scadalts/scadalts).  

@@ -4,7 +4,7 @@ Open Source project for Supervisory Control and Data Acquisiton system. It is an
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/SCADA-LTS/Scada-LTS?include_prereleases&label=Latest%20Scada-LTS%20release&style=for-the-badge)](https://github.com/SCADA-LTS/Scada-LTS/releases)
 ![GitHub Release Date](https://img.shields.io/github/release-date/SCADA-LTS/Scada-LTS?style=for-the-badge)
-![GitHub](https://img.shields.io/github/license/SCADA-LTS/Scada-LTS?style=for-the-badge)
+![GitHub](https://img.shields.io/github/license/SCADA-LTS/Scada-LTS?style=for-the-badge)  
 [<img alt="Docker" src="https://img.shields.io/badge/Scadalts%20docker%20-%230db7ed.svg?&style=for-the-badge&logo=docker&logoColor=white"/>](https://hub.docker.com/r/scadalts/scadalts)
 [![Docker Image Size (tag)](https://img.shields.io/docker/image-size/scadalts/scadalts/siv_dev?color=%232496ed&label=Size&style=for-the-badge)](https://hub.docker.com/r/scadalts/scadalts)
 [<img alt="TravisCI" src="https://img.shields.io/badge/travisci%20-%232B2F33.svg?&style=for-the-badge&logo=travis&logoColor=white"/>](https://travis-ci.org/github/SCADA-LTS)

@@ -9,20 +9,41 @@ Open Source project for Supervisory Control and Data Acquisiton system. It is an
 [![Docker Image Size (tag)](https://img.shields.io/docker/image-size/scadalts/scadalts/siv_dev?color=%232496ed&label=Size&style=for-the-badge)](https://hub.docker.com/r/scadalts/scadalts)
 [<img alt="TravisCI" src="https://img.shields.io/badge/travisci%20-%232B2F33.svg?&style=for-the-badge&logo=travis&logoColor=white"/>](https://travis-ci.org/github/SCADA-LTS)
 
+# Quick start
+Works on:  
+<img alt="Windows 10" src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
+<img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
+<img alt="MacOS" src="https://img.shields.io/badge/MacOS-FFFFFF?style=for-the-badge&logo=apple&logoColor=black" />
+<img alt="Raspberry Pi" src="https://img.shields.io/badge/-Raspberry%20Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi"/>
+### Booting the application
+The easiest way to start with Scada-LTS is to launch the docker image from our official [Docker Hub repository](https://hub.docker.com/r/scadalts/scadalts) with `latest` tag. Explanation how to do that was explained in our [docker tutorial](https://github.com/SCADA-LTS/Scada-LTS/wiki/Run-ScadaLTS-on-docker---instruction). General snippet was presented below:
+```shell
+docker pull scadalts/scadalts:latest
+docker run -p 81:8080 scadalts/scadalts:latest
+```
+Now open your web browser on:  
+`localhost:81\ScadaBR`
 
-### Social channels
+_There is also another [image repository](https://hub.docker.com/r/reggsoft/scadalts_dev) for develop versions of the Scada-LTS. Following repository contains only images for specific feature branches._
+
+### Navigation within application
+To start using the Scada-LTS application we suggest to use ScadaBR tutorial that is available on [SourceForge](https://sourceforge.net/p/scadabr/wiki/Manual%20ScadaBR%20English%200%20Summary/). Most features are very similar to that which was presented there. Some of them may not be available or could be changed. This application has many HELP messages included so user can just read them when something is not obvious.
+
+### Local deployment
+You can download the latest Scada-LTS application `*.war` package from [release page](https://github.com/SCADA-LTS/Scada-LTS/releases).  Step by step instruction how to do in on Linux was described [here](https://github.com/SCADA-LTS/Scada-LTS/wiki/Install-Scada-LTS-on-linux). 
+
+# Social channels
 [<img alt="Youtube" src="https://img.shields.io/badge/Scada%20LTS%20-%23FF0000.svg?&style=for-the-badge&logo=YouTube&logoColor=white"/>](https://www.youtube.com/channel/UCpdS61DC09NDlA11k5lfriQ)
 [<img alt="Facebook" src="https://img.shields.io/badge/Facebook%20-%231877F2.svg?&style=for-the-badge&logo=Facebook&logoColor=white"/>](https://www.facebook.com/pg/ScadaLTS/posts/)
 [<img alt="Slack" src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white" />](https://scadalts.slack.com)
 [<img alt="Stack Overflow" src="https://img.shields.io/badge/-Stack%20overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white"/>](https://stackoverflow.com/questions/tagged/scadalts)
 
-### Available for
-<img alt="Windows 10" src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-<img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-<img alt="MacOS" src="https://img.shields.io/badge/MacOS-FFFFFF?style=for-the-badge&logo=apple&logoColor=black" />
-<img alt="Raspberry Pi" src="https://img.shields.io/badge/-Raspberry%20Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi"/>
+If you have any question about Scada-LTS feel free to ask on [StackOverflow](http://stackoverflow.com/questions/tagged/scadalts) forum with Scada-LTS tag or on our [GitHub Discussions](https://github.com/SCADA-LTS/Scada-LTS/discussions).  
+We have a community that has developed and implemented ScadaBR and for sure will try to help you if you have any issue or questions. We will try to solve your problems and suggest the best solutions.
 
-### Build on
+Video tutorials with example Scada-LTS configuration will be available on our [YouTube channel](https://www.youtube.com/watch?v=CMleh636cMU&list=PLcDTNW9LNZVXGB7hJdRiNn7eRSsdXVoKr).
+
+# Development
 <img alt="GitHub" src="https://img.shields.io/badge/github%20-%23121011.svg?&style=for-the-badge&logo=github&logoColor=white"/>
 <img alt="Java" src="https://img.shields.io/badge/java-%23ED8B00.svg?&style=for-the-badge&logo=java&logoColor=white"/>
 <img alt="Spring" src="https://img.shields.io/badge/spring%20-%236DB33F.svg?&style=for-the-badge&logo=spring&logoColor=white"/>
@@ -31,16 +52,6 @@ Open Source project for Supervisory Control and Data Acquisiton system. It is an
 <img alt="Mocha" src="https://img.shields.io/badge/-mocha-%238D6748?&style=for-the-badge&logo=mocha&logoColor=white"/>
 <img alt="MySQL" src="https://img.shields.io/badge/mysql-%2300f.svg?&style=for-the-badge&logo=mysql&logoColor=white"/>
 
-
-# Quick start
-The easiest way to start is launch the Scada-LTS Docker image using the [instruction](https://github.com/SCADA-LTS/Scada-LTS/wiki/Run-ScadaLTS-on-docker---instruction). You can find the official Docker Images on the our [Docker Hub repository](https://hub.docker.com/r/scadalts/scadalts).  
-There is also another [image repository](https://hub.docker.com/r/reggsoft/scadalts_dev) for develop versions of the Scada-LTS. Following repository contains only images for specific feature branches. 
-
-Other way to start is cloning the repository and build it on your own. Step by step instruction how to do in on Linux was described [here](https://github.com/SCADA-LTS/Scada-LTS/wiki/Install-Scada-LTS-on-linux). 
-
-To start using the Scada-LTS application we suggest to use ScadaBR tutorial that is available on [SourceForge](https://sourceforge.net/p/scadabr/wiki/Manual%20ScadaBR%20English%200%20Summary/). Most features are very similar to that which was presented there. Some of them may not be available or could be changed. This application has many HELP messages included so user can just read them when something is not obvious.
-
-# Development
 First time to our project? You want to start adding some awesome stuff? Firstly you have to deal with installation all required libraries and dependencies. Then if your application will have been built successfully you can start developing a new features. For people who do not know what to do at the beginning we prepared instructions for two most popular Java IDE. 
 ## Preparing the environment
 - [Eclipse J2E IDE](https://github.com/SCADA-LTS/Scada-LTS/wiki/Prepare-environment-to-develop-(Eclipse-J2E-IDE))
@@ -55,10 +66,6 @@ To keep our project clean we introduced some rules that should be obey. They are
 - [Contribution rules](https://github.com/SCADA-LTS/Scada-LTS/wiki/Contributing-rules)
 - [Merge conflicts](https://github.com/SCADA-LTS/Scada-LTS/wiki/Rules-of-fixing-the-conflicts-in-ScadaLTS.)
 - [Unit tests rules](https://github.com/SCADA-LTS/Scada-LTS/wiki/Rules-of-writing-unit-tests-in-ScadaLTS)
-
-# Community
-If you have any question about Scada-LTS feel free to ask on [our forum](http://stackoverflow.com/questions/tagged/scadalts).  
-We have a community that has developed and implemented ScadaBR and for sure will try to help you if you have any issue or questions. We will try to solve your problems and suggest the best solutions.
 
 # Authors
 [Our team](https://github.com/SCADA-LTS/Scada-LTS/wiki/The-Team) tries to provide the best user experience while you are using this application. This application is still under development but it main business core is ready to be deployed. We are fixing the bugs and we are trying to implement a new User Interface that will be intuitive, fast and reliable. 

@@ -82,3 +82,19 @@
 
 
 
+1. Install Tomcat server  
+```apt-get install tomcat7```
+2. Install MySQL server  
+```apt-get install mysql-server```
+3. Login and create **scadalts** database  
+```mysql -u [user] -p```  
+```create database scadalts;```
+4. Download latest released WAR file from [GitHub](https://github.com/SCADA-LTS/Scada-LTS/releases).  
+Copy downloaded file to Tomcat **webapps** directory  
+```cp ScadaBR.war $CATALINA_HOME/webapps/```
+5. Copy Tomcat configuration file:  
+[Configuration](https://github.com/SCADA-LTS/Scada-LTS/blob/develop/docker/config/context.xml) to be copied into:  
+```$CATALINA_HOME/conf/context.xml```
+7. Start Tomcat server  
+```/etc/init.d/tomcat7 restart```
+   

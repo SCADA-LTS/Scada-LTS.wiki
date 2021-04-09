@@ -16,6 +16,16 @@ We work together as Teal organisation where we treat each other equal. Our goal 
 - [Artur Wolak](https://github.com/arturro96)
 - [sselvaggi](https://github.com/sselvaggi)
 
+### Contributors:
+[Arkadiusz Parafiniuk](https://github.com/ArkadiuszParafiniuk), 
+[Diego Rodrigues Ferreira](https://github.com/katesclau), 
+[Jarosław Morzyniec](https://github.com/Morzyniec), 
+[Jerzy Piejko](https://github.com/JerzyPiejko), 
+[Konrad Daniek](https://github.com/wisyr), 
+[Marcin Gołda](https://github.com/marcingolda), 
+[Mateusz Kaproń](https://github.com/matkapron), 
+[Tomasz Skrobol](https://github.com/TomashHawk)
+
 ## About us
 We work as a team day by day to improve the Scada-LTS project. We try to use the cutting edge technologies to make the best user experience in this kind of application. If you noticed a problem send a message to us and we will try do our best to solve your issue.
 

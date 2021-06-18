@@ -22,7 +22,7 @@ docker pull scadalts/scadalts:latest
 docker run -p 81:8080 scadalts/scadalts:latest
 ```
 Now open your web browser on:  
-`localhost:81\ScadaBR`
+`localhost:81/ScadaBR`
 
 _There is also another [image repository](https://hub.docker.com/r/reggsoft/scadalts_dev) for develop versions of the Scada-LTS. Following repository contains only images for specific feature branches._
 

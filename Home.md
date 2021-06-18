@@ -16,10 +16,10 @@ Works on:
 <img alt="MacOS" src="https://img.shields.io/badge/MacOS-FFFFFF?style=for-the-badge&logo=apple&logoColor=black" />
 <img alt="Raspberry Pi" src="https://img.shields.io/badge/-Raspberry%20Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi"/>
 ### Booting the application
-The easiest way to start with Scada-LTS is to launch the docker image from our official [Docker Hub repository](https://hub.docker.com/r/scadalts/scadalts) with `latest` tag. Explanation how to do that was explained in our [docker tutorial](https://github.com/SCADA-LTS/Scada-LTS/wiki/Run-ScadaLTS-on-docker---instruction). General snippet was presented below:
+The easiest way to start with Scada-LTS is to launch the docker image from our official [Docker Hub repository](https://hub.docker.com/r/scadalts/scadalts) with `release` tag. Explanation how to do that was explained in our [docker tutorial](https://github.com/SCADA-LTS/Scada-LTS/wiki/Run-ScadaLTS-on-docker---instruction). General snippet was presented below:
 ```shell
-docker pull scadalts/scadalts:latest
-docker run -p 81:8080 scadalts/scadalts:latest
+docker pull scadalts/scadalts:release
+docker run -p 81:8080 scadalts/scadalts:release
 ```
 Now open your web browser on:  
 `localhost:81/ScadaBR`

@@ -6,11 +6,11 @@ Docker installation is explained on the [official Docker site](https://docs.dock
 ## Running latest stable version
 Create the simplest docker container with Scada-LTS application. While this container is running user is able to operate through the application instance. Container keeps the state of the application until it has not been removed. It is possible to keep more than one container of specific image. 
 1. Use your CLI to download the latest Scada-LTS image  
-`docker pull scadalts/scadalts:latest`
-2. Verify that image with tag **'latest'** from **'scadalts/scadalts'** repository has been downloaded. (optional)
-3. Create and run a simple docker container from latest image  
+`docker pull scadalts/scadalts:release`
+2. Verify that image with tag **'release'** from **'scadalts/scadalts'** repository has been downloaded. (optional)
+3. Create and run a simple docker container from release image  
 *(parameter **-p** expose and perform port mapping from internal port 8080 to external 81 that is visible on host machine)*  
-`docker run -p 81:8080 scadalts/scadalts:latest`  
+`docker run -p 81:8080 scadalts/scadalts:release`  
 4. Open the browser and wait for the Scada-LTS application to start.  
 `http://localhost:81/ScadaBR/`
 

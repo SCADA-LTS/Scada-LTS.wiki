@@ -20,8 +20,15 @@ sudo apt install mysql-server-5.7
 sudo mysql_secure_installation
 mysqld --initialize
 sudo systemctl start mysql
+sudo mysql
 ```
-Then create a new database with name: `scadalts`
+Then configure root user and create a "scadalts" database:
+```
+ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';
+FLUSH PRIVILEGES;
+CREATE DATABASE scadalts;
+```
+
 
 ## Tomcat installation
 Tomcat is a web server that will host the Scada-LTS application. It requires Java to be installed. 
@@ -50,7 +57,7 @@ It will be file with extension ***.war**
 
 Move that file to Tomcat web application server directory.
 ```
-mv <filename.war> /usr/share/tomcat9/webapps/
+mv <filename.war> /var/lib/tomcat9/webapps/
 ```
 
 # Run application

@@ -61,6 +61,10 @@ docker-compose down
 
 ## Running Scada-LTS
 Changing the scadalts tag inside docker-compose.yml file you can easly switch between different versions of Scada-LTS.
+Finally when server will be running the application should be available from any browser on following address:
+```
+localhost:8080/Scada-LTS
+```
 ### Stable version
 By default in **docker-compose.yml** there is a reference to the scadalts/scadalts image with `master` tag in **scadalts** service.
 Master tag is the latest stable version of Scada-LTS. Stable varsions are that that was merged with master branch of our code. 

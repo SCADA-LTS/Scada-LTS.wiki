@@ -35,7 +35,7 @@ To fix that problem you can start them manually in following order:
   docker-compose up scadalts
   ```
 
-That script download the latest stable version of Scada-LTS from our official [Docker Hub repository](https://hub.docker.com/r/scadalts/scadalts). More details how to configure the application can be found in our [docker tutorial](https://github.com/SCADA-LTS/Scada-LTS/wiki/Run-ScadaLTS-on-docker---instruction).
+That script download the latest stable version of Scada-LTS from our official [Docker Hub repository](https://hub.docker.com/r/scadalts/scadalts). More details how to configure the application can be found in our [docker tutorial](https://github.com/SCADA-LTS/Scada-LTS/wiki/Scada-LTS-docker-compose-tutorial).
 
 *There is also another [image repository](https://hub.docker.com/r/reggsoft/scadalts_dev) for develop versions of the Scada-LTS. Following repository contains only images for specific feature branches.*
 

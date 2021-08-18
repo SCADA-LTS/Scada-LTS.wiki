@@ -18,7 +18,7 @@ During the Scada-LTS docker image build process we paste the [context XML](https
 where we specify the database connection to **database** container. By default Scada-LTS has exposed port **8080** and **8000** to the host so you can access it from your host machine.
 
 - **IMPORTANT**  
-  You can change the database reference if you attach to running container with interactive shell. Just change the `url` parameter inside `<Resource ...>` xml tag. How to attach to running container see [Attaching interactive shell](https://github.com/SCADA-LTS/Scada-LTS/wiki/Run-ScadaLTS-on-docker---instruction#attaching-interactive-shell) section below.
+  You can change the database reference if you attach to running container with interactive shell. Just change the `url` parameter inside `<Resource ...>` xml tag. How to attach to running container see [Attaching interactive shell](https://github.com/SCADA-LTS/Scada-LTS/wiki/Scada-LTS-on-Docker-tutorial#attaching-interactive-shell) section below.
 
 ## Commands
 ### Creating and starting containers

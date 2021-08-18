@@ -6,8 +6,9 @@ Open Source project for Supervisory Control and Data Acquisiton system. It is an
 ![GitHub Release Date](https://img.shields.io/github/release-date/SCADA-LTS/Scada-LTS?style=for-the-badge)
 ![GitHub](https://img.shields.io/github/license/SCADA-LTS/Scada-LTS?style=for-the-badge)  
 [<img alt="Docker" src="https://img.shields.io/badge/Scadalts%20docker%20-%230db7ed.svg?&style=for-the-badge&logo=docker&logoColor=white"/>](https://hub.docker.com/r/scadalts/scadalts)
-[![Docker Image Size (tag)](https://img.shields.io/docker/image-size/scadalts/scadalts/siv_dev?color=%232496ed&label=Size&style=for-the-badge)](https://hub.docker.com/r/scadalts/scadalts)
-[<img alt="TravisCI" src="https://img.shields.io/badge/travisci%20-%232B2F33.svg?&style=for-the-badge&logo=travis&logoColor=white"/>](https://travis-ci.org/github/SCADA-LTS)
+[![Docker Image Size (tag)](https://img.shields.io/docker/image-size/scadalts/scadalts/siv_dev?color=%232496ed&label=Size&style=for-the-badge)](https://hub.docker.com/r/scadalts/scadalts)  
+![Scada-LTS GH Actions Workflow](https://github.com/SCADA-LTS/Scada-LTS/actions/workflows/build.yml/badge.svg)
+
 
 # Quick start
 Works on:  
@@ -15,16 +16,28 @@ Works on:
 <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
 <img alt="MacOS" src="https://img.shields.io/badge/MacOS-FFFFFF?style=for-the-badge&logo=apple&logoColor=black" />
 <img alt="Raspberry Pi" src="https://img.shields.io/badge/-Raspberry%20Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi"/>
-### Booting the application
-The easiest way to start with Scada-LTS is to launch the docker image from our official [Docker Hub repository](https://hub.docker.com/r/scadalts/scadalts) with `release` tag. Explanation how to do that was explained in our [docker tutorial](https://github.com/SCADA-LTS/Scada-LTS/wiki/Run-ScadaLTS-on-docker---instruction). General snippet was presented below:
-```shell
-docker pull scadalts/scadalts:release
-docker run -p 81:8080 scadalts/scadalts:release
-```
-Now open your web browser on:  
-`localhost:81/ScadaBR`
 
-_There is also another [image repository](https://hub.docker.com/r/reggsoft/scadalts_dev) for develop versions of the Scada-LTS. Following repository contains only images for specific feature branches._
+## Booting the application
+The easiest way to start with Scada-LTS is to launch the docker environment that is described inside [docker-compose.yml](https://github.com/SCADA-LTS/Scada-LTS/blob/develop/docker-compose.yml) file. You need to have a Docker engine installed on your machine.
+Then you can download that file and in directory where you save that file you can type:
+
+```shell
+docker-compose up
+```
+
+That command will start "database" and "scadalts" docker containers and then you can access the application at the following address from your browser: `localhost:8080/Scada-LTS`
+
+- **IMPORTANT NOTE!**  
+Sometimes "scadalts" docker container is loaded faster than the "database" so you can see that the application is not available.
+To fix that problem you can start them manually in following order:
+  ```
+  docker-compose up database
+  docker-compose up scadalts
+  ```
+
+That script download the latest stable version of Scada-LTS from our official [Docker Hub repository](https://hub.docker.com/r/scadalts/scadalts). More details how to configure the application can be found in our [docker tutorial](https://github.com/SCADA-LTS/Scada-LTS/wiki/Run-ScadaLTS-on-docker---instruction).
+
+*There is also another [image repository](https://hub.docker.com/r/reggsoft/scadalts_dev) for develop versions of the Scada-LTS. Following repository contains only images for specific feature branches.*
 
 ### Navigation within application
 To start using the Scada-LTS application we suggest to use ScadaBR tutorial that is available on [SourceForge](https://sourceforge.net/p/scadabr/wiki/Manual%20ScadaBR%20English%200%20Summary/). Most features are very similar to that which was presented there. Some of them may not be available or could be changed. This application has many HELP messages included so user can just read them when something is not obvious.

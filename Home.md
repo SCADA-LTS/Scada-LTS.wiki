@@ -39,11 +39,12 @@ That script download the latest stable version of Scada-LTS from our official [D
 
 *There is also another [image repository](https://hub.docker.com/r/reggsoft/scadalts_dev) for develop versions of the Scada-LTS. Following repository contains only images for specific feature branches.*
 
+### Local deployment
+You can download the latest Scada-LTS application `*.war` package from [release page](https://github.com/SCADA-LTS/Scada-LTS/releases).  Step by step instruction how to do in on Linux was described [here](https://github.com/SCADA-LTS/Scada-LTS/wiki/Scada-LTS-Linux-installation-tutorial). 
+
 ### Navigation within application
 To start using the Scada-LTS application we suggest to use ScadaBR tutorial that is available on [SourceForge](https://sourceforge.net/p/scadabr/wiki/Manual%20ScadaBR%20English%200%20Summary/). Most features are very similar to that which was presented there. Some of them may not be available or could be changed. This application has many HELP messages included so user can just read them when something is not obvious.
 
-### Local deployment
-You can download the latest Scada-LTS application `*.war` package from [release page](https://github.com/SCADA-LTS/Scada-LTS/releases).  Step by step instruction how to do in on Linux was described [here](https://github.com/SCADA-LTS/Scada-LTS/wiki/Install-Scada-LTS-on-linux). 
 
 # Social channels
 [<img alt="Youtube" src="https://img.shields.io/badge/Scada%20LTS%20-%23FF0000.svg?&style=for-the-badge&logo=YouTube&logoColor=white"/>](https://www.youtube.com/channel/UCpdS61DC09NDlA11k5lfriQ)

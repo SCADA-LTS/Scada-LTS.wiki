@@ -6,7 +6,6 @@ Scada-LTS is an open-source project that is under development by [SCADA-LTS](htt
    - Add proper labels to that issue.
 2. Create your own branch
    - Follow the naming conventions: `feature/#ISSUE_NUMBER_description` etc.
-   - Change `.travis.yml` file and add your branch to `branches: only` array.
 3. Make your changes
    - Commit your changes.  
 _Remember to type #ISSUE_NUMBER into the commit description message to be included into GitHub issue reference. Try to keep your commits messages readable._

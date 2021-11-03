@@ -49,6 +49,7 @@ http://localhost:8080
 # Installation of Scada-LTS
 We have to prepare tomcat server for handling the connection with database. So we have to add MySQL-Connector to server libraries and configure the context.xml file with resource definition. 
 - Add [that file](https://github.com/SCADA-LTS/Scada-LTS/raw/develop/WebContent/WEB-INF/lib/mysql-connector-java-5.1.49.jar) to `/usr/share/tomcat9/lib/` directory.
+- Add files from [that directory](https://github.com/SCADA-LTS/Scada-LTS/tree/develop/tomcat/lib) to tomcat `/usr/share/tomcat9/lib/` libs.
 - Change also the `/etc/tomcat9/context.xml` with [following configuration](https://github.com/SCADA-LTS/Scada-LTS/blob/develop/docker/config/context.xml).  
   *(Note: Make sure that resource url parameter is navigating to 'localhost' not to 'database')*
 

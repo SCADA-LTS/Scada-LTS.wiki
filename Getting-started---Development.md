@@ -71,6 +71,9 @@ gradle -v
 - Setup the Database connection in `$CATALINA_HOME\conf\context.xml` file.  
   Replace it with that [configuration file](https://github.com/SCADA-LTS/Scada-LTS/blob/develop/docker/config/context.xml)
 
+  *From version 2.6.10 there's change in context.xml to work with Docker Compose, so after coping this file to Tomcat, change line:
+`url="jdbc:mysql://database:3306/scadalts"` to `url="jdbc:mysql://localhost:3306/scadalts"`*
+
 ## MySQL
 &nbsp;&nbsp;&nbsp;&nbsp;MySQL must be matching the provided version. If not there will be a problem with establishing the connection from the Scada-LTS application.
 ### Windows 

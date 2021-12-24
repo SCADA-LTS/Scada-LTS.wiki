@@ -10,7 +10,7 @@ Scada-LTS is complex application that has many of relations between specific com
 ### 🧪 JUnit Tests 
 All necessary information is available on [dedicated page](https://github.com/SCADA-LTS/Scada-LTS/wiki/Rules-of-writing-unit-tests-in-ScadaLTS) for UnitTests in Scada-LTS. Briefly all the provided functionality in backend should be verified and protected by the simple JUnit tests. But what to test? Inputs and Outputs from specific controllers, services or methods.
 
-### 🎯 Mocha Unit Tests 
+### 💠️ Mocha Unit Tests 
 Mocha tests are stored inside ["unit"](https://github.com/SCADA-LTS/Scada-LTS/tree/develop/scadalts-ui/tests) directory in ScadaLts-UI subproject. There is validated frontend logic such like the layout, visibility, accessibility and specific methods processing. Most of the logic is performed in the backend side but the UI must sometimes process the input messages and convert them to valid format and that are the things that should be checked. 
 
 ### 🌀 Cypress E2E Test 

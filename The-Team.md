@@ -13,10 +13,10 @@ We work together as Teal organisation where we treat each other equal. Our goal 
 - [Grzegorz Bylica](https://github.com/grzesiekb)
 - [Radosław Jajko](https://github.com/radek2s)
 - [Kamil Jarmusik](https://github.com/Limraj) - [DevWider.com](http://devwider.com/)
-- [Artur Wolak](https://github.com/arturro96)
 - [sselvaggi](https://github.com/sselvaggi)
 
 ### Contributors:
+[Artur Wolak](https://github.com/arturro96)
 [Arkadiusz Parafiniuk](https://github.com/ArkadiuszParafiniuk), 
 [Diego Rodrigues Ferreira](https://github.com/katesclau), 
 [Jarosław Morzyniec](https://github.com/Morzyniec), 

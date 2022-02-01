@@ -49,6 +49,9 @@ You can download the latest Scada-LTS application `*.war` package from [release 
 ### Navigation within application
 To start using the Scada-LTS application we suggest to use ScadaBR tutorial that is available on [SourceForge](https://sourceforge.net/p/scadabr/wiki/Manual%20ScadaBR%20English%200%20Summary/). Most features are very similar to that which was presented there. Some of them may not be available or could be changed. This application has many HELP messages included so user can just read them when something is not obvious.
 
+#### 📚 Example scenario
+**Are you new to the Scada-LTS? 👶🏻** You want to know how to use this application? No problem we have just created a basic tutorial scenario where you can follow the steps to create a fully functional Scada system. ["Home Scenario"](https://github.com/SCADA-LTS/Scada-LTS/tree/examples/doc/examples/home) will introduce you to basic business objects and show you relations within objects inside this app. 
+If you do not want to create everything from scratch there is attached "Zip" file with ready configuration that you can just import into your app. 
 
 # Social channels
 [<img alt="Youtube" src="https://img.shields.io/badge/Scada%20LTS%20-%23FF0000.svg?&style=for-the-badge&logo=YouTube&logoColor=white"/>](https://www.youtube.com/channel/UCpdS61DC09NDlA11k5lfriQ)

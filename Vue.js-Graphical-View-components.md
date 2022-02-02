@@ -14,3 +14,7 @@ Graphical View is a page where user can define the custom "panels" that can repr
 | [Modern Range Chart](https://github.com/SCADA-LTS/Scada-LTS/blob/develop/scadalts-ui/src/components/amcharts/readme.md) | <div id="chart-range-X" .../> | Chart for browsing point values from specific time period |
 
 
+## Example project
+If you want to see how to configure specific component you can open the following [Tutorial Scenario](https://github.com/SCADA-LTS/Scada-LTS/tree/examples/doc/examples/components) with ready to use examples. 
+
+

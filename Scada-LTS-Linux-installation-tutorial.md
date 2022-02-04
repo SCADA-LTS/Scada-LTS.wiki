@@ -24,7 +24,7 @@ sudo mysql
 ```
 Then configure root user and create a "scadalts" database:
 ```
-ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';
+ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'root';
 FLUSH PRIVILEGES;
 CREATE DATABASE scadalts;
 ```

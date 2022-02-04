@@ -49,8 +49,8 @@ Using that approach you can easyly switch to other configurations.
 - Set-up the PATH environment variable to bin directory of you installation location  
   *(for example `nano ~/.bashrc` and then add at the bottom of that file this lines and save it)* 
   ```
-  JAVA_HOME=/opt/java/jdk-11  
-  PATH=$JAVA_HOME/bin:$PATH
+export JAVA_HOME=/opt/java/jdk-11  
+export PATH=$JAVA_HOME/bin:$PATH
 - Verify that Java is installed correctly, open your terminal and type `java -version`
 
 ## Gradle

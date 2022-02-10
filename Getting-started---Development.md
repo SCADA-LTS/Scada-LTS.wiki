@@ -68,11 +68,15 @@ gradle -v
   - Linux: in the same way as before but to `/opt/tomcat`
 - Set-up the new environment variable with name: `CATALINA_HOME` that is a reference to tomcat main directory.  
   *(That is required to perform Java build operation)*
+- Import additional Tomcat server libraries:
+  - Add [that file](https://github.com/SCADA-LTS/Scada-LTS/raw/develop/WebContent/WEB-INF/lib/mysql-connector-java-5.1.49.jar) to `/usr/share/tomcat9/lib/` directory.
+  - Add files from [that directory](https://github.com/SCADA-LTS/Scada-LTS/tree/develop/tomcat/lib) to tomcat `/usr/share/tomcat9/lib/` libs.  
 - Setup the Database connection in `$CATALINA_HOME\conf\context.xml` file.  
   Replace it with that [configuration file](https://github.com/SCADA-LTS/Scada-LTS/blob/develop/docker/config/context.xml)
 
   *From version 2.6.10 there's change in context.xml to work with Docker Compose, so after coping this file to Tomcat, change line:
 `url="jdbc:mysql://database:3306/scadalts"` to `url="jdbc:mysql://localhost:3306/scadalts"`*
+
 
 ## MySQL
 &nbsp;&nbsp;&nbsp;&nbsp;MySQL must be matching the provided version. If not there will be a problem with establishing the connection from the Scada-LTS application.

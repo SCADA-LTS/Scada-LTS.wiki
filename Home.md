@@ -25,7 +25,7 @@ Then you can download that file and in directory where you save that file you ca
 docker-compose up
 ```
 
-That command will start "database" and "scadalts" docker containers and then you can access the application at the following address from your browser: `localhost:8080/Scada-LTS`
+That command will start "database" and "scadalts" docker containers and then you can access the application at the following address from your browser: `localhost:8080/Scada-LTS`. Default user: admin/admin.
 
 - **IMPORTANT NOTE!**  
 Sometimes "scadalts" docker container is loaded faster than the "database" so you can see that the application is not available.

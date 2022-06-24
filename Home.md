@@ -18,7 +18,7 @@ Works on:
 <img alt="Raspberry Pi" src="https://img.shields.io/badge/-Raspberry%20Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi"/>
 
 ## Booting the application
-The easiest way to start with Scada-LTS is to launch the docker environment that is described inside [docker-compose.yml](https://github.com/SCADA-LTS/Scada-LTS/blob/develop/docker-compose.yml) file. You need to have a Docker engine installed on your machine.
+The easiest way to start with Scada-LTS is to launch the docker environment that is described inside [docker-compose.yml.zip](https://github.com/SCADA-LTS/Scada-LTS/releases/download/v2.6.17/docker-compose.yml.zip) file. The file must be unzip. You need to have a Docker engine installed on your machine.
 Then you can download that file and in directory where you save that file you can type:
 
 ```shell

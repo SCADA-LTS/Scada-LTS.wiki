@@ -6,7 +6,7 @@ Graphical View is a page where user can define the custom "panels" that can repr
 
 | Component | HTML Tag | Description |
 | --- | --- | --- |
-| IsAlive | <div id="app-isalive" .../> | Check the connection to Scada-LTS server |
+| [IsAlive](https://github.com/SCADA-LTS/Scada-LTS/wiki/IsAlive-component) | <div id="app-isalive" .../> | Check the connection to Scada-LTS server |
 | [IsAlive2 (WatchDog)](https://github.com/SCADA-LTS/Scada-LTS/tree/release/2.6.12/scadalts-ui/src/components/graphical_views/watchdog) | <div id="app-isalive2" .../> | Advanced condition check of Scada-LTS application |
 | AutoManual CMP | <div id="app-cmp-X" .../> | Render state based on the provided configuration |
 | [AutoManual v2](https://github.com/SCADA-LTS/Scada-LTS/blob/release/2.6.10/scadalts-ui/src/components/graphical_views/cmp2/README.md) | <div id="app-cmp2-X" .../> | Improved CMP component  |

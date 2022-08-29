@@ -124,6 +124,78 @@ Open your terminal and type `npm -v`
 Windows you need to download it from [official site](https://git-scm.com/download/win).
 The easiest way to install git is to use the installer.
 
+## Quick install - Linux Ubuntu 20.04+
+**1. Install mysql server/client commandline:**
+- Description: https://www.vultr.com/docs/how-to-install-mysql-5-7-on-ubuntu-20-04/
+
+**2. Install mysql client:** (optional)
+- Download: https://dbeaver.io/files/dbeaver-ce_latest_amd64.deb
+```
+sudo dpkg -i dbeaver-ce_22.1.4_amd64.deb
+```
+
+**3. Install JDK11:**
+```
+sudo apt update
+sudo apt install openjdk-11-jdk
+```
+
+**4. Install Apache Tomcat 9:**
+- https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.53/bin/apache-tomcat-9.0.53.tar.gz
+```
+tar -x -f apache-tomcat-9.0.53.tar.gz
+```
+- Set CATALINA_HOME in ~/.bashrc :
+```
+vim ~/.bashrc
+source ~/.bashrc
+```
+
+- Copy jar lib to CATALINA_HOME/lib from:
+```
+https://github.com/SCADA-LTS/Scada-LTS/tree/develop/tomcat/lib
+```
+```
+https://github.com/SCADA-LTS/Scada-LTS/raw/develop/WebContent/WEB-INF/lib/mysql-connector-java-5.1.49.jar
+```
+
+- Copy context.xml file to CATALINA_HOME/conf:
+```
+https://github.com/SCADA-LTS/Scada-LTS/blob/develop/docker/config/context.xml
+```
+
+**5. Install Git:**
+```
+sudo apt update
+sudo apt install git
+```
+
+**6. Install npm:**
+```
+sudo apt update
+sudo apt install npm
+```
+
+**7. Install Intellij:** 
+- https://www.jetbrains.com/idea/download/download-thanks.html?platform=linux&code=IIC
+```
+tar -x -f ideaIC-2022.2.tar.gz
+```
+- run:
+```
+./ideaIC-2022.2/bin/idea.sh
+```
+- Clone Scada-LTS project;
+- Create remote JVM port 8000, module Scada-LTS as remote-debug;
+- Build and deploy application:
+```
+gradle clearTomcat installWebDependency test warDev deployTomcat
+```
+- Run application:
+```
+gradle rubDebug
+```
+
 # Scada-LTS project initialization
 
 Find a good place on your local drive where to store your Scada-LTS project. And in that place use Git Tool to download it from the GitHub repository. 
@@ -142,4 +214,5 @@ It's up to you to choose the IDE that you want to use. But we recommend to use t
 
 - [JetBrains IntelliJ IDEA](https://github.com/SCADA-LTS/Scada-LTS/wiki/Prepare-environment-to-develop-(IntelliJ-Community))
 - [Eclipse J2E IDE](https://github.com/SCADA-LTS/Scada-LTS/wiki/Prepare-environment-to-develop-(Eclipse-J2E-IDE))
+
 

@@ -205,8 +205,7 @@ git clone https://github.com/SCADA-LTS/Scada-LTS.git
 
 Now you should be able to build and run the project using **Gradle**. That command will build the Java application from source code and then will try to compile the Frontend apllication with installing all necessary dependencies. Then that two projects will be bundled together into the one `Scada-LTS.war` file that will be deployed to the Tomcat server.
 ```
-gradle clearTomcat installWebDependency test warDev deployTomcat
-gradle rubDebug
+gradle clearTomcat installWebDependency test warDev deployTomcat rubDebug
 ```
 When it will be ready you should be able to access to the application at the following address: `localhost:8080/ScadaBR`.
 

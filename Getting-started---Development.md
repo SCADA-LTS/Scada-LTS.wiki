@@ -124,7 +124,26 @@ Open your terminal and type `npm -v`
 Windows you need to download it from [official site](https://git-scm.com/download/win).
 The easiest way to install git is to use the installer.
 
-## Quick install - Linux Ubuntu 20.04+
+# Scada-LTS project initialization
+
+Find a good place on your local drive where to store your Scada-LTS project. And in that place use Git Tool to download it from the GitHub repository. 
+```
+git clone https://github.com/SCADA-LTS/Scada-LTS.git
+```
+
+Now you should be able to build and run the project using **Gradle** (support <= v7.1). That command will build the Java application from source code and then will try to compile the Frontend apllication with installing all necessary dependencies. Then that two projects will be bundled together into the one `Scada-LTS.war` file that will be deployed to the Tomcat server.
+```
+gradle buildRunDebugDev
+```
+When it will be ready you should be able to access to the application at the following address: `localhost:8080/ScadaBR`.
+
+# Integrated Developmnet Environments (IDEs)
+It's up to you to choose the IDE that you want to use. But we recommend to use the JetBrains IntelliJ for the base Java application and VisualStudio Code for the Frontend sub-project. But you can use any other IDE that you want.
+
+- [JetBrains IntelliJ IDEA](https://github.com/SCADA-LTS/Scada-LTS/wiki/Prepare-environment-to-develop-(IntelliJ-Community))
+- [Eclipse J2E IDE](https://github.com/SCADA-LTS/Scada-LTS/wiki/Prepare-environment-to-develop-(Eclipse-J2E-IDE))
+
+# Quick install - Linux Ubuntu 20.04+
 **1. Install mysql server/client commandline:**
 - Description: https://www.vultr.com/docs/how-to-install-mysql-5-7-on-ubuntu-20-04/
 
@@ -176,7 +195,7 @@ sudo apt update
 sudo apt install npm
 ```
 
-**7. Install Intellij:** 
+**7. Install and configure Intellij:** 
 - https://www.jetbrains.com/idea/download/download-thanks.html?platform=linux&code=IIC
 ```
 tar -x -f ideaIC-2022.2.tar.gz
@@ -187,32 +206,14 @@ tar -x -f ideaIC-2022.2.tar.gz
 ```
 - Clone Scada-LTS project;
 - Create remote JVM port 8000, module Scada-LTS as remote-debug;
-- Build and deploy application:
+- Build, deploy, and run application (mysql server is running, support Gradle <= v7.1):
 ```
-gradle clearTomcat installWebDependency test warDev deployTomcat
+gradle buildRunDebugDev
 ```
-- Run application:
+**8. Open application:**
+Open in browser: 
 ```
-gradle rubDebug
+http://localhost:8080/ScadaBR
 ```
-
-# Scada-LTS project initialization
-
-Find a good place on your local drive where to store your Scada-LTS project. And in that place use Git Tool to download it from the GitHub repository. 
-```
-git clone https://github.com/SCADA-LTS/Scada-LTS.git
-```
-
-Now you should be able to build and run the project using **Gradle**. That command will build the Java application from source code and then will try to compile the Frontend apllication with installing all necessary dependencies. Then that two projects will be bundled together into the one `Scada-LTS.war` file that will be deployed to the Tomcat server.
-```
-gradle clearTomcat installWebDependency test warDev deployTomcat rubDebug
-```
-When it will be ready you should be able to access to the application at the following address: `localhost:8080/ScadaBR`.
-
-# Integrated Developmnet Environments (IDEs)
-It's up to you to choose the IDE that you want to use. But we recommend to use the JetBrains IntelliJ for the base Java application and VisualStudio Code for the Frontend sub-project. But you can use any other IDE that you want.
-
-- [JetBrains IntelliJ IDEA](https://github.com/SCADA-LTS/Scada-LTS/wiki/Prepare-environment-to-develop-(IntelliJ-Community))
-- [Eclipse J2E IDE](https://github.com/SCADA-LTS/Scada-LTS/wiki/Prepare-environment-to-develop-(Eclipse-J2E-IDE))
 
 

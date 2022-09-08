@@ -16,6 +16,7 @@ Using that approach you can easyly switch to other configurations.
   - [Git]()
 - [Scada-LTS project initialization]()
 - [Integrated Developmnet Environments (IDEs)]()
+- [Quick install - Linux Ubuntu 20.04+]()
 
 # Current technology stack table:
 | Technology | Version | Description |

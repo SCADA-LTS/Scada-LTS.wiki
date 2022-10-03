@@ -46,6 +46,17 @@ And you can open the browser on that address:
 http://localhost:8080
 ```
 
+## jSerialComm Configuration
+More information about jSerialComm: https://fazecast.github.io/jSerialComm/
+
+However, on linux system configuration is necessary as long as we are not running on root:
+```
+sudo usermod -a -G uucp username
+sudo usermod -a -G dialout username
+sudo usermod -a -G lock username
+sudo usermod -a -G tty username
+```
+
 # Installation of Scada-LTS
 We have to prepare tomcat server for handling the connection with database. So we have to add MySQL-Connector to server libraries and configure the context.xml file with resource definition. 
 - Add [that file](https://github.com/SCADA-LTS/Scada-LTS/raw/develop/WebContent/WEB-INF/lib/mysql-connector-java-5.1.49.jar) to `/usr/share/tomcat9/lib/` directory.

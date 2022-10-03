@@ -59,6 +59,7 @@ export PATH=$JAVA_HOME/bin:$PATH
 ```
 gradle -v
 ```
+Support Gradle <= v7.1
 
 ## Tomcat
 &nbsp;&nbsp;&nbsp;&nbsp;Tomcat is an servlet web-application server. 

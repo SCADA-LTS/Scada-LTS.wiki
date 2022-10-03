@@ -22,7 +22,7 @@ Using that approach you can easyly switch to other configurations.
 | Technology | Version | Description |
 | :--- | :---: | --- |
 | Java | 11 | Base programic language |
-| Gradle | 6.8.1 | Tool for building the application |
+| Gradle | 7.1 | Tool for building the application |
 | Tomcat | 9.0.41 | Servlet server for application |
 | MySQL | 5.7 | Database server for data persistence |
 | NodeJS | 15.9.0 | JavaScript runtime for New UI |

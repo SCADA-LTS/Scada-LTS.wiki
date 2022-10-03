@@ -75,5 +75,23 @@ You can change that tag to `latest` to run the latest version of Scada-LTS based
 ### Development version
 There is an option to run any of avaialabe image of Scada-LTS but you have to find adequate tag on our [DockerHub repository](https://hub.docker.com/r/scadalts/scadalts/tags).
 
+## Access Serial Devices in Docker
+
+### Unix
+I added device sharing for docker, only on unix system(macos x, linux):
+
+```
+devices:
+   - "/dev/:/dev/"
+```
+
+### Windows
+Assuming there is a COM1 port, change if you have other ports:
+
+```
+devices:
+   - "COM1:/dev/ttyS1"
+```
+
 ---
 [See classic Docker approach tutorial.](https://github.com/SCADA-LTS/Scada-LTS/wiki/Scada-LTS-on-Docker-tutorial)

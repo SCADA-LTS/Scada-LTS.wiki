@@ -12,7 +12,7 @@ Using that approach you can easyly switch to other configurations.
   - [Gradle]()
   - [Tomcat]()
   - [MySQL]()
-  - [NodeJS]()
+  - [Node.js]()
   - [Git]()
 - [Scada-LTS project initialization]()
 - [Integrated Developmnet Environments (IDEs)]()
@@ -25,7 +25,7 @@ Using that approach you can easyly switch to other configurations.
 | Gradle | 7.1 | Tool for building the application |
 | Tomcat | 9.0.41 | Servlet server for application |
 | MySQL | 5.7 | Database server for data persistence |
-| NodeJS | 15.9.0 | JavaScript runtime for New UI |
+| Node.js | 14.20.1/15.9.0 | JavaScript runtime for New UI |
 | Git | 2.17.1 | Version control for source code |
 
 
@@ -59,7 +59,7 @@ export PATH=$JAVA_HOME/bin:$PATH
 ```
 gradle -v
 ```
-Support Gradle <= v7.1
+Support Gradle v6.8.1-v7.1
 
 ## Tomcat
 &nbsp;&nbsp;&nbsp;&nbsp;Tomcat is an servlet web-application server. 
@@ -110,15 +110,15 @@ Support Gradle <= v7.1
   If there is a problem with MySQL server check the Internet for the solution.
   This installation process was based on the [digitalOcean tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04) so check it for more details.
 
-## NodeJS
-- Download the Long Term Support (LTS) version of NodeJS from [official site](https://nodejs.org/en/download/).
+## Node.js
+- Download the Long Term Support (LTS) version of Node.js from [official site](https://nodejs.org/en/download/).
 - Extract that file to specific location
   - Windows: like in our example to `C:\services\node`
   - Linux: in the same way as before but to `/opt/node`
-- Add a new entry to `PATH` that is a reference to nodejs main directory.  
+- Add a new entry to `PATH` that is a reference to Node.js main directory.  
   *(/opt/node/node-v15/bin:$PATH)* 
-- Verify that NodeJS is installed correctly, open your terminal and type `node -v`
-- Verify that Node Package Manager (npm) was installed with NodeJS correctly.\
+- Verify that Node.js is installed correctly, open your terminal and type `node -v`
+- Verify that Node Package Manager (npm) was installed with Node.js correctly.\
 Open your terminal and type `npm -v`
 
 ## Git
@@ -133,7 +133,7 @@ Find a good place on your local drive where to store your Scada-LTS project. And
 git clone https://github.com/SCADA-LTS/Scada-LTS.git
 ```
 
-Now you should be able to build and run the project using **Gradle** (support <= v7.1). That command will build the Java application from source code and then will try to compile the Frontend apllication with installing all necessary dependencies. Then that two projects will be bundled together into the one `Scada-LTS.war` file that will be deployed to the Tomcat server.
+Now you should be able to build and run the project using **Gradle** (support v6.8.1-v7.1). That command will build the Java application from source code and then will try to compile the Frontend apllication with installing all necessary dependencies. Then that two projects will be bundled together into the one `Scada-LTS.war` file that will be deployed to the Tomcat server.
 ```
 gradle buildRunDebugDev
 ```
@@ -208,7 +208,7 @@ tar -x -f ideaIC-2022.2.tar.gz
 ```
 - Clone Scada-LTS project;
 - Create remote JVM port 8000, module Scada-LTS as remote-debug;
-- Build, deploy, and run application (mysql server is running, support Gradle <= v7.1):
+- Build, deploy, and run application (mysql server is running, support Gradle v6.8.1-v7.1):
 ```
 gradle buildRunDebugDev
 ```

@@ -3,6 +3,12 @@
  - **Note!**  
     Now it will be more complicated to run Scada-LTS application outside docker-compose enviroment. The most challenging part is to run the database server. So we recommend to use [docker-compose approach](https://github.com/SCADA-LTS/Scada-LTS/wiki/Scada-LTS-docker-compose-tutorial).
 
+- **IMPORTANT**  
+  We do not recommend using docker in a production environment.
+However, if you decide to make docker save data permanently, you need to configure volumes:
+https://docs.docker.com/storage/volumes/
+
+
 ## Running latest stable version
 Create the simplest docker container with Scada-LTS application. While this container is running user is able to operate through the application instance. Container keeps the state of the application until it has not been removed. It is possible to keep more than one container of specific image. 
 1. Use your CLI to download the latest Scada-LTS image  

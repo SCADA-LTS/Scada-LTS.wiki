@@ -1,4 +1,8 @@
 # Running Scada-LTS on Docker
+- **IMPORTANT**  
+  We do not recommend using docker in a production environment.
+However, if you decide to make docker save data permanently, you need to configure volumes:
+https://docs.docker.com/storage/volumes/
 
 ## Docker installation
 Docker installation is explained on the [official Docker site](https://docs.docker.com/engine/install). If you are a newbie to the Docker Environment we suggest to get acquainted with [Getting started Guide](https://docs.docker.com/get-started/). When everything is installed you can proceed. 

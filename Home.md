@@ -18,6 +18,11 @@ Works on:
 <img alt="Raspberry Pi" src="https://img.shields.io/badge/-Raspberry%20Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi"/>
 
 ## Booting the application
+- **IMPORTANT**  
+  We do not recommend using docker in a production environment.
+However, if you decide to make docker save data permanently, you need to configure volumes:
+https://docs.docker.com/storage/volumes/
+
 The easiest way to start with Scada-LTS is to launch the docker environment that is described inside [docker-compose.yml.zip](https://github.com/SCADA-LTS/Scada-LTS/releases/download/v2.6.17/docker-compose.yml.zip) file. You need to have a Docker engine installed on your machine.
 Then you can download that file, unzip and in directory where you save that file you can type:
 

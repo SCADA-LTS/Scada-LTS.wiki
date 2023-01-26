@@ -19,8 +19,7 @@ Works on:
 
 ## Booting the application
 - **IMPORTANT**  
-  We do not recommend using docker in a production environment.
-However, if you decide to make docker save data permanently, you need to configure volumes:
+  If you decide to use docker in production, you need to configure volumes to permanently store data:
 https://docs.docker.com/storage/volumes/
 
 The easiest way to start with Scada-LTS is to launch the docker environment that is described inside [docker-compose.yml.zip](https://github.com/SCADA-LTS/Scada-LTS/releases/download/v2.6.17/docker-compose.yml.zip) file. You need to have a Docker engine installed on your machine.

@@ -11,11 +11,11 @@ https://docs.docker.com/storage/volumes/
 ## Running latest stable version
 Create the simplest docker container with Scada-LTS application. While this container is running user is able to operate through the application instance. Container keeps the state of the application until it has not been removed. It is possible to keep more than one container of specific image. 
 1. Use your CLI to download the latest Scada-LTS image  
-`docker pull scadalts/scadalts:release`
+`docker pull scadalts/scadalts:latest`
 2. Verify that image with tag **'release'** from **'scadalts/scadalts'** repository has been downloaded. (optional)
 3. Create and run a simple docker container from release image  
 *(parameter **-p** expose and perform port mapping from internal port 8080 to external 81 that is visible on host machine)*  
-`docker run -p 81:8080 scadalts/scadalts:release`  
+`docker run -p 81:8080 scadalts/scadalts:latest`  
 3. Attach shell and change the database reference inside `context.xml` file.
 4. Restart container and open the browser. Wait for the Scada-LTS application to start.  
 `http://localhost:81/ScadaBR/`
@@ -68,13 +68,13 @@ docker exec -it <container_name> bash
 All Scada-LTS versions are available from official [Scada-LTS Docker Hub](https://hub.docker.com/r/scadalts/scadalts/tags) profile. Next to the specific TAG there is a field with specific command with that tag to copy/paste. 
 
 ### Latest development version
-This image is labeled with **siv_dev** TAG. It contains the latest changes that has been made on the **develop branch** on the GitHub repository.  
+This image is labeled with **latest** TAG. It contains the latest changes that has been made on the **develop branch** on the GitHub repository.  
 Example:  
-`docker pull scadalts/scadalts:siv_dev`
+`docker pull scadalts/scadalts:latest`
 
 ### Specific feature version
-To check the specific feature build version just find the TAG that respond to the GitHub issue number. Image is an output of the Travis-CI build process.  
+To check the specific feature build version just find the TAG that respond to the GitHub pullrequest number.
 Example:  
-`docker pull scadalts/scadalts:1502`
+`docker pull scadalts/scadalts:pr-1502`
 
 

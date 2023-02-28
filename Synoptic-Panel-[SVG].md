@@ -1,6 +1,8 @@
 ## Field id requirements
 **Note the feature is available from version 2.7.1 however it is in alpha version.**
 
+**[Detailed information for the developer](https://github.com/SCADA-LTS/Scada-LTS/blob/develop/scadalts-ui/src/views/SynopticPanel/README.md)**
+
 Id field in svg file, must match the regex:
 
 `SLTS_((waterlevel|fan|point|state|valve)_\d|(_(background\b|background_right|background_left|value)))+\b`
@@ -37,6 +39,8 @@ All available possibilities, of course, you can create many objects of a given t
 
 ## Creating SVG graphics
 **Note the feature is available from version 2.7.1 however it is in alpha version.**
+
+**[Detailed information for the developer](https://github.com/SCADA-LTS/Scada-LTS/blob/develop/scadalts-ui/src/views/SynopticPanel/README.md)**
 
 1. We recommend using Inkscape:
 [Inkscape Site](https://inkscape.org/)

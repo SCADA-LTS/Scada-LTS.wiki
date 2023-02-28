@@ -13,7 +13,7 @@ All available possibilities, of course, you can create many objects of a given t
 - SLTS_waterlevel_1
 - SLTS_waterlevel_1_background
 
-2. Valve: (binary type)
+2. Valve: (Prefers type: binary)
 - SLTS_valve_1
 - SLTS_valve_1_background_left,
 - SLTS_valve_1_background_right,
@@ -25,7 +25,7 @@ All available possibilities, of course, you can create many objects of a given t
 - SLTS_point_1_value
 - SLTS_point_1_label
 
-4. Fan: (Prefers type: numeric(adjustable rotation speed), binary (enable/disable))
+4. Fan: (Prefers type: numeric (infinitely speed control), multistate (stepped speed control), binary (enable/disable))
 - SLTS_fan_1
 - SLTS_fan_1_background
 - SLTS_fan_1_value

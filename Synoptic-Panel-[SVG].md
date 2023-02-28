@@ -1,4 +1,5 @@
 ## Field id requirements
+**Note the feature is available from version 2.7.1 however it is in alpha version.**
 
 Id field in svg file, must match the regex:
 
@@ -35,6 +36,7 @@ All available possibilities, of course, you can create many objects of a given t
 - SLTS_state_1_label
 
 ## Creating SVG graphics
+**Note the feature is available from version 2.7.1 however it is in alpha version.**
 
 1. We recommend using Inkscape:
 [Inkscape Site](https://inkscape.org/)

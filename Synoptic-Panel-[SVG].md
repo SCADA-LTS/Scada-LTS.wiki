@@ -4,6 +4,8 @@
 
 **[Detailed information for the developer](https://github.com/SCADA-LTS/Scada-LTS/blob/develop/scadalts-ui/src/views/SynopticPanel/README.md)**
 
+[Youtube tutorial video - Subscribe to the channel if you need such content](https://www.youtube.com/watch?v=1za1GMlaUJk)
+
 ## Field id requirements
 Id field in svg file, must match the regex:
 

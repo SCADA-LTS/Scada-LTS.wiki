@@ -44,8 +44,8 @@ All available possibilities, of course, you can create many objects of a given t
 1. We recommend using Inkscape:
 [Inkscape Site](https://inkscape.org/)
 
-2. Text fields must be unflow: 
-![Screenshot 2023-02-17 at 12 07 17](https://user-images.githubusercontent.com/35842300/219632885-8590ebd3-e1c0-4648-b40e-b725d021b3f3.png)
+2. Text fields must be unflow (red-bad, green-good): 
+![219632885-8590ebd3-e1c0-4648-b40e-b725d021b3f3_1212](https://user-images.githubusercontent.com/35842300/221939772-a6490a11-b1b5-4780-9f53-237c140eb3f9.png)
 
 3. You can use Group/Layout to organize your views (Not necessary, but recommended for complex view):
 ![Screenshot 2023-02-17 at 12 31 50](https://user-images.githubusercontent.com/35842300/219640919-a8fa24e3-a1b3-452d-9b2e-62744d0180de.png)

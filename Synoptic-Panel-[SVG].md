@@ -48,7 +48,7 @@ All available possibilities, of course, you can create many objects of a given t
 
 ![Screenshot 2023-02-17 at 12 07 17](https://user-images.githubusercontent.com/35842300/219632885-8590ebd3-e1c0-4648-b40e-b725d021b3f3.png)
 
-3. You can use Group/Layout to organize your views:
+3. You can use Group/Layout to organize your views (Not necessary, but recommended for complex view):
 
 ![Screenshot 2023-02-17 at 12 31 50](https://user-images.githubusercontent.com/35842300/219640919-a8fa24e3-a1b3-452d-9b2e-62744d0180de.png)
 ![Screenshot 2023-02-17 at 12 33 06](https://user-images.githubusercontent.com/35842300/219641336-0db475cb-a3ec-465a-949b-8b875320b41e.png)

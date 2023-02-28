@@ -1,4 +1,6 @@
-**I. Id field in svg file, must match the regex:**
+## I. Field id requirements
+
+Id field in svg file, must match the regex:
 
 `SLTS_((waterlevel|fan|point|state|valve)_\d|(_(background\b|background_right|background_left|value)))+\b`
 
@@ -32,20 +34,21 @@ All available possibilities, of course, you can create many objects of a given t
 - SLTS_state_1_value
 - SLTS_state_1_label
 
-**II. We recommend using Inkscape:**
+## II. Creating SVG graphics
 
+1. We recommend using Inkscape:
 [Inkscape Site](https://inkscape.org/)
 
-1. Text fields must be unflow: 
+2. Text fields must be unflow: 
 
 ![Screenshot 2023-02-17 at 12 07 17](https://user-images.githubusercontent.com/35842300/219632885-8590ebd3-e1c0-4648-b40e-b725d021b3f3.png)
 
-2. You can use Group/Layout to organize your views:
+3. You can use Group/Layout to organize your views:
 
 ![Screenshot 2023-02-17 at 12 31 50](https://user-images.githubusercontent.com/35842300/219640919-a8fa24e3-a1b3-452d-9b2e-62744d0180de.png)
 ![Screenshot 2023-02-17 at 12 32 32](https://user-images.githubusercontent.com/35842300/219641159-07b33e3f-d8c6-482b-aeb2-a3982d6156ff.png)
 ![Screenshot 2023-02-17 at 12 33 06](https://user-images.githubusercontent.com/35842300/219641336-0db475cb-a3ec-465a-949b-8b875320b41e.png)
 
-3. Example SVG:
+4. Example SVG:
 
 ![milk](https://user-images.githubusercontent.com/35842300/219638835-cb269bda-c424-4c14-be5d-e90d4e78905d.svg)

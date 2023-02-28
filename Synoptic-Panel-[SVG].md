@@ -1,8 +1,10 @@
-## Field id requirements
+## Version information and other notes
+
 **Note the feature is available from version 2.7.1 however it is in alpha version.**
 
 **[Detailed information for the developer](https://github.com/SCADA-LTS/Scada-LTS/blob/develop/scadalts-ui/src/views/SynopticPanel/README.md)**
 
+## Field id requirements
 Id field in svg file, must match the regex:
 
 `SLTS_((waterlevel|fan|point|state|valve)_\d|(_(background\b|background_right|background_left|value)))+\b`

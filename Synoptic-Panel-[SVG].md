@@ -48,7 +48,6 @@ All available possibilities, of course, you can create many objects of a given t
 3. You can use Group/Layout to organize your views:
 
 ![Screenshot 2023-02-17 at 12 31 50](https://user-images.githubusercontent.com/35842300/219640919-a8fa24e3-a1b3-452d-9b2e-62744d0180de.png)
-![Screenshot 2023-02-17 at 12 32 32](https://user-images.githubusercontent.com/35842300/219641159-07b33e3f-d8c6-482b-aeb2-a3982d6156ff.png)
 ![Screenshot 2023-02-17 at 12 33 06](https://user-images.githubusercontent.com/35842300/219641336-0db475cb-a3ec-465a-949b-8b875320b41e.png)
 
 4. Example SVG:

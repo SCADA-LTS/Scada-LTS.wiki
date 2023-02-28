@@ -40,9 +40,6 @@ All available possibilities, of course, you can create many objects of a given t
 - SLTS_state_1_label
 
 ## Creating SVG graphics
-**Note the feature is available from version 2.7.1 however it is in alpha version.**
-
-**[Detailed information for the developer](https://github.com/SCADA-LTS/Scada-LTS/blob/develop/scadalts-ui/src/views/SynopticPanel/README.md)**
 
 1. We recommend using Inkscape:
 [Inkscape Site](https://inkscape.org/)

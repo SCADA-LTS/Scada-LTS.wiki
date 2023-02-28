@@ -12,6 +12,7 @@ Graphical View is a page where user can define the custom "panels" that can repr
 | [AutoManual v2](https://github.com/SCADA-LTS/Scada-LTS/blob/release/2.6.10/scadalts-ui/src/components/graphical_views/cmp2/README.md) | <div id="app-cmp2-X" .../> | Improved CMP component  |
 | [Modern Chart](https://github.com/SCADA-LTS/Scada-LTS/blob/develop/scadalts-ui/src/components/amcharts/readme.md) | <div id="chart-line-X" .../> | Renponsive AmChart JavaScript chart |
 | [Modern Range Chart](https://github.com/SCADA-LTS/Scada-LTS/blob/develop/scadalts-ui/src/components/amcharts/readme.md) | <div id="chart-range-X" .../> | Chart for browsing point values from specific time period |
+| [SVG Synoptic Panel](https://github.com/SCADA-LTS/Scada-LTS/blob/develop/scadalts-ui/src/views/SynopticPanel/README.md), [User manual](https://github.com/SCADA-LTS/Scada-LTS/wiki/Synoptic-Panel-%5BSVG%5D) | Not applicable | Creating views based on SVG graphic files|
 
 
 ## Example project

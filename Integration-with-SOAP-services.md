@@ -32,7 +32,7 @@ compression="on"/>
 This command will create a file in home directory logged user:
 `public.crt`
 
-4. Last step import public.crt to JVM cacerts (default password to cacerts is 'changeit'):
+4. Next step import public.crt to JVM cacerts (default password to cacerts is 'changeit'):
 
 `keytool -importcert -alias tomcat -keystore $JAVA_HOME/lib/security/cacerts -storepass changeit -file public.crt`
 
@@ -42,7 +42,7 @@ If you get an error:
 
 it means the crt file is corrupted, you need to repeat step 3.
 
-#### 2.2. The third step is to enable the soap-services user, for this you need to log in to the Admin, go to the "Users" tab, find "soap-services" and uncheck the "disabled" box and then click "save".
+#### 2.2. The last step is to enable the soap-services user, for this you need to log in to the Admin, go to the "Users" tab, find "soap-services" and uncheck the "disabled" box and then click "save".
 
 ### 3. Use SOAP services:
 Address:

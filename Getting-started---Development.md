@@ -25,7 +25,7 @@ Using that approach you can easyly switch to other configurations.
 | Gradle | 7.1 | Tool for building the application |
 | Tomcat | 9.0.41 | Servlet server for application |
 | MySQL | 5.7 | Database server for data persistence |
-| Node.js | 14.20.1/15.9.0 | JavaScript runtime for New UI |
+| Node.js | 14.20.1 | JavaScript runtime for New UI |
 | Git | 2.17.1 | Version control for source code |
 
 

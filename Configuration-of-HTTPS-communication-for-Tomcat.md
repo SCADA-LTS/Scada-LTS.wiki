@@ -16,7 +16,9 @@ keystoreFile="${user.home}/scada-lts.jks" keystorePass="changeit"
 compression="on"/>
 ```
 3. Run Tomcat with Scada-LTS, after stared Tomcat, go to home directory, and execute in command line:
+
 `keytool -printcert -sslserver 127.0.0.1:8443 -rfc >> public.crt`
+
 This command will create a file in home directory logged user:
 `public.crt`
 
@@ -24,7 +26,7 @@ This command will create a file in home directory logged user:
 
 `keytool -importcert -alias tomcat -keystore $JAVA_HOME/lib/security/cacerts -storepass changeit -file public.crt`
 
-on windows:
+on windows (cmd):
 
 `keytool -importcert -alias tomcat -keystore "%JAVA_HOME%\lib\security\cacerts" -storepass changeit -file public.crt`
 

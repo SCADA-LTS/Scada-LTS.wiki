@@ -24,6 +24,10 @@ This command will create a file in home directory logged user:
 
 `keytool -importcert -alias tomcat -keystore $JAVA_HOME/lib/security/cacerts -storepass changeit -file public.crt`
 
+on windows:
+
+`keytool -importcert -alias tomcat -keystore "%JAVA_HOME%\lib\security\cacerts" -storepass changeit -file public.crt`
+
 If you get an error:
 
 `keytool error: java.lang.Exception: Input not an X.509 certificate`

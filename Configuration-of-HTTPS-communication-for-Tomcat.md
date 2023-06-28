@@ -1,6 +1,9 @@
-1. Login to the user system on which you want to launch tomcat with the application, and execute the command there: (if keytool not installed go to JAVA_HOME/bin, keytool included with the JRE)
+1. Go to home directory, and execute the command there: (if keytool not installed go to JAVA_HOME/bin, keytool included with the JRE)
 
-`keytool -keystore scada-lts.jks -storepass changeit -deststoretype jks -genkeypair -keyalg RSA -alias tomcat -dname "CN=localhost, OU=Scada-LTS, O=Scada-LTS, L=Krakow , ST=Malopolskie, C=PL" -ext "SAN=DNS:localhost,IP:127.0.0.1"`
+`keytool -keystore "$HOME/scada-lts.jks" -storepass changeit -deststoretype jks -genkeypair -keyalg RSA -alias tomcat -dname "CN=localhost, OU=Scada-LTS, O=Scada-LTS, L=Krakow , ST=Malopolskie, C=PL" -ext "SAN=DNS:localhost,IP:127.0.0.1"`
+
+on windows (cmd):
+`keytool -keystore "%HOME%\scada-lts.jks" -storepass changeit -deststoretype jks -genkeypair -keyalg RSA -alias tomcat -dname "CN=localhost, OU=Scada-LTS, O=Scada-LTS, L=Krakow , ST=Malopolskie, C=PL" -ext "SAN=DNS:localhost,IP:127.0.0.1"`
 
 This command will create a file in home directory logged user:
 `scada-lts.jks`
@@ -24,7 +27,7 @@ This command will create a file in home directory logged user:
 
 4. Next step import public.crt to JVM cacerts (default password to cacerts is 'changeit'):
 
-`keytool -importcert -alias tomcat -keystore $JAVA_HOME/lib/security/cacerts -storepass changeit -file public.crt`
+`keytool -importcert -alias tomcat -keystore "$JAVA_HOME/lib/security/cacerts" -storepass changeit -file public.crt`
 
 on windows (cmd):
 

@@ -3,6 +3,7 @@
 `keytool -keystore "$HOME/scada-lts.jks" -storepass changeit -deststoretype jks -genkeypair -keyalg RSA -alias tomcat -dname "CN=localhost, OU=Scada-LTS, O=Scada-LTS, L=Krakow , ST=Malopolskie, C=PL" -ext "SAN=DNS:localhost,IP:127.0.0.1"`
 
 on windows (cmd):
+
 `keytool -keystore "%HOME%\scada-lts.jks" -storepass changeit -deststoretype jks -genkeypair -keyalg RSA -alias tomcat -dname "CN=localhost, OU=Scada-LTS, O=Scada-LTS, L=Krakow , ST=Malopolskie, C=PL" -ext "SAN=DNS:localhost,IP:127.0.0.1"`
 
 This command will create a file in home directory logged user:
@@ -20,7 +21,11 @@ compression="on"/>
 ```
 3. Run Tomcat with Scada-LTS, after stared Tomcat, go to home directory, and execute in command line:
 
-`keytool -printcert -sslserver 127.0.0.1:8443 -rfc >> public.crt`
+`keytool -printcert -sslserver 127.0.0.1:8443 -rfc >> "$HOME/public.crt"`
+
+on windows (cmd):
+
+`keytool -printcert -sslserver 127.0.0.1:8443 -rfc >> "%HOME%\public.crt`
 
 This command will create a file in home directory logged user:
 `public.crt`

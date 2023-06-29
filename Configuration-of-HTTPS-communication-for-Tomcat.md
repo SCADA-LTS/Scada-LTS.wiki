@@ -25,7 +25,7 @@ compression="on"/>
 
 on windows (cmd):
 
-`keytool -printcert -sslserver 127.0.0.1:8443 -rfc >> " %HomeDrive%%HomePath%\public.crt"`
+`keytool -printcert -sslserver 127.0.0.1:8443 -rfc >> "%HomeDrive%%HomePath%\public.crt"`
 
 This command will create a file in home directory logged user:
 `public.crt`

@@ -1,4 +1,195 @@
 
+
+# Table of Contents
+[1. Scada-LTS Installation using standalone installer](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#1-scada-lts-installation-using-standalone-installer-)
+
+[2. Enviromental variables](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#2-enviromental-variables-)
+
+[3. Node.js](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#3-nodejs-)
+
+[4. IntelliJ](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#4-intellij-)
+
+[5. Docker compose](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#5-docker-compose-)
+
+[6. jSerialComm Configuration](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#6-jserialcomm-configuration-)
+
+* [Archives 30.06.2023](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#archives-date-30062023-)
+
+# Current technology stack table:
+| Technology | Version | Description |
+| :--- | :---: | --- |
+| Java | 11 | Base programic language |
+| Gradle | 7.1 | Tool for building the application |
+| Tomcat | 9.0.75 | Servlet server for application |
+| MySQL | 8.0.33 | Database server for data persistence |
+| Node.js | 14.20.1 | JavaScript runtime for New UI |
+| Git | 2.17.1 | Version control for source code |
+
+## 1. Scada-LTS Installation using standalone installer [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#table-of-contents)
+
+***
+
+1.1 Go to https://github.com/SCADA-LTS/linux-installer and select [releases](https://github.com/SCADA-LTS/linux-installer/releases) tab and then download latest release to desired folder.
+
+1.2. Go to location of downloaded installer and extract it.
+
+1.3. Start first script by using terminal and typing `./mysql_start.sh`
+
+Script will ask for some basic information to make configuration run correctly. Below is an example of the data that can be entered:
+* Port: 3306
+* Username: admin
+* Password: admin
+* root password: root
+
+After providing the information you should wait for the line confirming the correct operation of the database:
+
+`~/linux-installer-1.2.0/mysql/server/bin/mysqld: ready for connections. Version: '8.0.33'  socket: '/tmp/mysql.sock'  port: 3306  MySQL Community Server - GPL.`
+
+***
+
+1.4. Start second terminal and run `./tomcat_start.sh` script.
+
+Similar to first script you will have to provide some information, example below:
+* Enter port: 8080
+* Enter username: root
+* enter password: root
+* enter database port: 3306 (same as one you provided while configurating database)
+* enter database username: admin
+* enter database password: admin
+
+***
+
+After that you should be able to access Scada-LTS via web browser by typing in search bar `localhost:8080/Scada-LTS`
+
+## 2. Enviromental variables [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#table-of-contents)
+You will have to add PATH for Java and Catalina in `~/.bashrc` file using any available text editor e.g.:
+* `nano ~/.bashrc` or `vim ~/.bashrc`
+
+On the bottom of this text file add two lines from below:
+* `export CATALINA_HOME="/absolute_path_to_installer/linux-installer-1.2.0/tomcat64/server"`
+* `export JAVA_HOME="/absolute_path_to_installer/linux-installer-1.2.0/java/jdk"`
+
+After all that type in terminal:
+* `source ~/.bashrc`
+
+This will reload Enviromental variables.
+
+## 3. Node.js [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#table-of-contents)
+First, you will need `nvm` which is Node Version Manager. You can install it running this command in terminal:
+* `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.2/install.sh | bash`
+
+You can check if nvm has installed correctly by typing:
+* `nvm --verison`
+
+When everything went succesfull we can install chosen version of Node.js with command below:
+* `nvm install v14.20.1`
+
+To make sure that correct version of node is installed type:
+* `node --version` 
+
+> NOTE: If you want to uninstall node or change version of it, you have to use nvm from now on.
+## 4. IntelliJ [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#table-of-contents)
+5.1. Download desired version of IntelliJ ([Ultimate](https://www.jetbrains.com/idea/download/download-thanks.html?platform=linux) or [Community](https://www.jetbrains.com/idea/download/download-thanks.html?platform=linux&code=IIC)).
+
+5.2. Put it in freshly made folder and extract it.
+
+5.3. Go inside extracted folder, then to `bin` folder and run `./idea.sh` script.
+
+5.4. Install git with command below: 
+
+* `sudo apt-get install git-all`
+
+You can confirm if git setup finished correctly by running `git version`.
+
+This should open your IntelliJ and make it ready to use.
+
+## 5. Docker-compose [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#table-of-contents)
+
+To check if you have any version of docker installed, run command from below in terminal.
+
+* `dpkg -l | grep -i docker`
+
+### Installing docker compose
+First, we start with commands below to update the `apt` package index:
+```
+sudo apt-get update
+sudo apt-get install ca-certificates curl gnupg
+```
+
+Run these commands to add docker’s official GPG key:
+```
+sudo install -m 0755 -d /etc/apt/keyrings
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
+sudo chmod a+r /etc/apt/keyrings/docker.gpg
+```
+Use command below to set up repository:
+```
+echo \
+  "deb [arch="$(dpkg --print-architecture)" signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/ubuntu \
+  "$(. /etc/os-release && echo "$VERSION_CODENAME")" stable" | \
+  sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+```
+
+Than, we install Docker engine and all necessary docker plugins.
+
+* `sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
+
+After that we install docker-compose itself with command below:
+
+* `sudo apt install docker-compose`
+
+To add non-admin user to docker group use command below:
+
+* `sudo usermod -aG docker user_name`
+
+Where `user_name` is the username of user you want to be able to launch docker.
+
+To launch Scada-LTS via docker-compose you will have to download [docker-compose.yml](https://github.com/SCADA-LTS/Scada-LTS/blob/develop/docker-compose.yml) to desired folder.
+
+Than go inside docker-compose.yml location using terminal and run:
+
+* `docker-compose up database`
+
+And in second terminal and same location:
+
+* `docker-compose up scadalts`
+
+> NOTE: You have to wait for `docker-compose up database` to finish, otherwise errors may appear.
+
+### Uninstalling docker compose
+
+To uninstall all files related to docker use these two commands below:
+
+* `` sudo apt-get purge -y `dpkg-query -W -f='${binary:Package}\t' '*docker*'` `` 
+* `` sudo apt-get autoremove -y --purge `dpkg-query -W -f='${binary:Package}\t' '*docker*'` ``
+
+To delete all files that docker created e.g. groups, sockets etc. use commands below:
+```
+sudo rm -rf /var/lib/docker /etc/docker
+sudo rm /etc/apparmor.d/docker
+sudo groupdel docker
+sudo rm -rf /var/run/docker.sock
+sudo rm /etc/apt/keyrings/docker.gpg
+```
+
+If you deleted everything correctly command below should return nothing.
+
+* `dpkg -l | grep -i docker`
+***
+
+## 6. jSerialComm Configuration [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#table-of-contents)
+More information about jSerialComm: https://fazecast.github.io/jSerialComm/
+
+However, on linux system configuration is necessary as long as we are not running on root:
+```
+sudo usermod -a -G uucp username
+sudo usermod -a -G dialout username
+sudo usermod -a -G lock username
+sudo usermod -a -G tty username
+```
+
+# Archives (Date: 30.06.2023) [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#table-of-contents)
+
 ## Table of Contents
 - [Current technology stack table]()
 - [Tools Installation]()

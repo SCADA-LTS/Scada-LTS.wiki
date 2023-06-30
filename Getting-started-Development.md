@@ -5,15 +5,15 @@
 
 [2. Enviromental variables](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#2-enviromental-variables-)
 
-[3. Node.js](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#3-nodejs-)
+[3. Node.js](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#3-nodejs-)
 
-[4. IntelliJ](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#4-intellij-)
+[4. IntelliJ](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#4-intellij-)
 
-[5. Docker compose](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#5-docker-compose-)
+[5. Docker compose](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#5-docker-compose-)
 
-[6. jSerialComm Configuration](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#6-jserialcomm-configuration-)
+[6. jSerialComm Configuration](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#6-jserialcomm-configuration-)
 
-* [Archives 30.06.2023](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#archives-date-30062023-)
+* [Archives 30.06.2023](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#archives-date-30062023-)
 
 # Current technology stack table:
 | Technology | Version | Description |

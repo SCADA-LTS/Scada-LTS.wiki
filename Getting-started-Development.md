@@ -188,7 +188,7 @@ sudo usermod -a -G lock username
 sudo usermod -a -G tty username
 ```
 
-# Archives (Date: 30.06.2023) [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#table-of-contents)
+# Archives (Date: 30.06.2023) [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#table-of-contents)
 
 ## Table of Contents
 - [Current technology stack table]()

@@ -27,8 +27,10 @@
 
 ## 1. Scada-LTS Installation using standalone installer [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#table-of-contents)
 
-***
 
+### Linux
+
+***
 1.1 Go to https://github.com/SCADA-LTS/linux-installer and select [releases](https://github.com/SCADA-LTS/linux-installer/releases) tab and then download latest release to desired folder.
 
 1.2. Go to location of downloaded installer and extract it.
@@ -57,11 +59,13 @@ Similar to first script you will have to provide some information, example below
 * enter database username: admin
 * enter database password: admin
 
-***
-
 After that you should be able to access Scada-LTS via web browser by typing in search bar `localhost:8080/Scada-LTS`
 
 ## 2. Enviromental variables [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#table-of-contents)
+
+### Linux
+
+***
 You will have to add PATH for Java and Catalina in `~/.bashrc` file using any available text editor e.g.:
 * `nano ~/.bashrc` or `vim ~/.bashrc`
 
@@ -75,6 +79,9 @@ After all that type in terminal:
 This will reload Enviromental variables.
 
 ## 3. Node.js [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#table-of-contents)
+### Linux
+
+***
 First, you will need `nvm` which is Node Version Manager. You can install it running this command in terminal:
 * `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.2/install.sh | bash`
 
@@ -89,6 +96,9 @@ To make sure that correct version of node is installed type:
 
 > NOTE: If you want to uninstall node or change version of it, you have to use nvm from now on.
 ## 4. IntelliJ [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#table-of-contents)
+### Linux
+
+***
 5.1. Download desired version of IntelliJ ([Ultimate](https://www.jetbrains.com/idea/download/download-thanks.html?platform=linux) or [Community](https://www.jetbrains.com/idea/download/download-thanks.html?platform=linux&code=IIC)).
 
 5.2. Put it in freshly made folder and extract it.
@@ -104,6 +114,9 @@ You can confirm if git setup finished correctly by running `git version`.
 This should open your IntelliJ and make it ready to use.
 
 ## 5. Docker-compose [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#table-of-contents)
+### Linux
+
+***
 
 To check if you have any version of docker installed, run command from below in terminal.
 
@@ -178,6 +191,9 @@ If you deleted everything correctly command below should return nothing.
 ***
 
 ## 6. jSerialComm Configuration [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#table-of-contents)
+### Linux
+
+***
 More information about jSerialComm: https://fazecast.github.io/jSerialComm/
 
 However, on linux system configuration is necessary as long as we are not running on root:

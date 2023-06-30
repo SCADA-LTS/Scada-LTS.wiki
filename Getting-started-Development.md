@@ -1,9 +1,9 @@
 
 
 # Table of Contents
-[1. Scada-LTS Installation using standalone installer](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#1-scada-lts-installation-using-standalone-installer-)
+[1. Scada-LTS Installation using standalone installer](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#1-scada-lts-installation-using-standalone-installer-)
 
-[2. Enviromental variables](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#2-enviromental-variables-)
+[2. Enviromental variables](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#2-enviromental-variables-)
 
 [3. Node.js](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#3-nodejs-)
 

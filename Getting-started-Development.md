@@ -25,7 +25,7 @@
 | Node.js | 14.20.1 | JavaScript runtime for New UI |
 | Git | 2.17.1 | Version control for source code |
 
-## 1. Scada-LTS Installation using standalone installer [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started---Development/_edit#table-of-contents)
+## 1. Scada-LTS Installation using standalone installer [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development/table-of-contents)
 
 ***
 

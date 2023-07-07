@@ -1,3 +1,14 @@
+## Links to updated tutorials:
+
+### [Scada-LTS installation guide for the customer.](https://github.com/SCADA-LTS/linux-installer)
+
+
+### [Scada-LTS installation guide for the developer.](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development)
+
+
+> NOTE: Data in archives below can be outdated, we recommend to use links above to get your enviroment set up.
+
+# [Archive 30.06.2023]
 Scada-LTS project is composed of one base Scada-LTS project and the second sub-project that is the Scada-LTS UI. The base project is classic old style monolith application that is under development to disassemble to smaller services. The sub-project is the User Interface application that use the REST API from core application. 
 
 This tutorial will guide you through the environment configuration process. If you are starting from scratch you should have working development environment at the end. That is the most basic project configuration where everyting is manually configured and you will have the full knowledge of the project. So that is why in some places we will download binaries from the Internet instead of using tools like `apt-get` and so on.

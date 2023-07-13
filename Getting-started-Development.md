@@ -11,7 +11,7 @@
 
 [4. IntelliJ](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#4-intellij-)
 
-[5. DBeaver - MySQL Client](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#5-dbeaver---mysql-client)
+[5. DBeaver - MySQL Client](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#5-dbeaver---mysql-client-)
 
 [6. Docker compose](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#6-docker-compose-)
 
@@ -214,7 +214,7 @@ To install Node.js on Windows:
 
 4. After everything loads, in Project tab, go to gradle > wrapper > gradle-wrapper.properties and change version of your gradle to 7.1.
 
-# 5. DBeaver - MySQL Client[↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#table-of-contents)
+# 5. DBeaver - MySQL Client [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#table-of-contents)
 
 ## Installation
 

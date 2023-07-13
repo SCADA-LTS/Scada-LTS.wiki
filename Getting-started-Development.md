@@ -208,6 +208,33 @@ To install Node.js on Windows:
 
 4. After everything loads, in Project tab, go to gradle > wrapper > gradle-wrapper.properties and change version of your gradle to 7.1.
 
+### Troubleshoot
+
+### Invalid Gradle JDK configuration found
+
+1. In IntelliJ project in top left corner, go to File > Settings.
+
+2. Type Gradle in search bar.
+
+![image](https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/d4ceb448-d6f8-48d5-8cc0-25476474d95f)
+
+3. In the Gradle JVM dropdown list select correct version of JDK and press OK.
+
+### Problem with SDK
+
+e.g.:  
+![image](https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/c57300f9-432b-400a-9fdb-00f149581e18)
+
+
+1. In IntelliJ, in Project bar right-click on Scada-LTS and select _Open Module Settings_.
+
+2. In Project Structure window on left side select _Project_.
+
+![image](https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/3f138a09-2939-4c5a-9859-d1aea1c51bb1)
+
+3. Select correct version of SDK from dropdown list marked on image above and press OK.
+
+
 # 5. DBeaver - MySQL Client [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#table-of-contents)
 
 ## Installation

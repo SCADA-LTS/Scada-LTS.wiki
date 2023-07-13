@@ -33,7 +33,6 @@
 
 ## Linux
 
-***
 1. Go to https://github.com/SCADA-LTS/linux-installer and select [releases](https://github.com/SCADA-LTS/linux-installer/releases) tab and then download latest release to desired folder.
 
 2. Go to location of downloaded installer and extract it.
@@ -48,8 +47,6 @@
 
    After providing the information you should wait for the line confirming the correct operation of the database:  
    `~/linux-installer-1.2.0/mysql/server/bin/mysqld: ready for connections. Version: '8.0.33'  socket: '/tmp/mysql.sock'  port: 3306  MySQL Community Server - GPL.`
-
-***
 
 4. Start second terminal and run `./tomcat_start.sh` script.
 
@@ -97,7 +94,6 @@ When installing Java remember to set **Will be installed on local hard drive** o
 
 ## Linux
 
-***
 1. You will have to add PATH for Java and Catalina in `~/.bashrc` file using any available text editor e.g.:
 
     `nano ~/.bashrc` or `vim ~/.bashrc`
@@ -137,7 +133,6 @@ To add enviromental variables in Windows operating system:
 # 3. Node.js [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#table-of-contents)
 ## Linux
 
-***
 1. You can check if you have any nvm or node.js installed on your PC using these commands:
    ```
     nvm --version  
@@ -181,7 +176,6 @@ To install Node.js on Windows:
 # 4. IntelliJ [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#table-of-contents)
 ## Linux
 
-***
 1. Download desired version of IntelliJ [here](https://www.jetbrains.com/idea/download/?section=linux).
 
 2. Put it in freshly made folder and extract it.
@@ -218,7 +212,6 @@ To install Node.js on Windows:
 
 ## Installation
 
-***
 
 ### Linux
 &nbsp;&nbsp;&nbsp;&nbsp;Download [Linux DBeaver Installer](https://dbeaver.io/files/dbeaver-ce_latest_amd64.deb), run it and wait for it to finish.  To launch it type `dbeaver` in console.  
@@ -244,8 +237,6 @@ To install Node.js on Windows:
 
 # 6. Docker-compose [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#table-of-contents)
 ## Linux
-
-***
 
 To check if you have any version of docker installed, run command from below in terminal.  
 
@@ -316,7 +307,6 @@ sudo rm /etc/apt/keyrings/docker.gpg
 If you deleted everything correctly command below should return nothing.
 
 * `dpkg -l | grep -i docker`
-***
 
 ***
 
@@ -365,7 +355,6 @@ If there is "Hyper-V" feature on your list, disable it.
 # 7. jSerialComm Configuration [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#table-of-contents)
 ## Linux
 
-***
 More information about jSerialComm: https://fazecast.github.io/jSerialComm/
 
 However, on linux system configuration is necessary as long as we are not running on root:

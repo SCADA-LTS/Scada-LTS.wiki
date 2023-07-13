@@ -39,8 +39,8 @@
 
 Script will ask for some basic information to make configuration run correctly. Below is an example of the data that can be entered:
 * Port: 3306
-* Username: admin
-* Password: admin
+* Username: root
+* Password: root
 * root password: root
 
 After providing the information you should wait for the line confirming the correct operation of the database:
@@ -53,11 +53,11 @@ After providing the information you should wait for the line confirming the corr
 
 Similar to first script you will have to provide some information, example below:
 * Enter port: 8080
-* Enter username: root
-* enter password: root
+* Enter username: tcuser
+* enter password: tcuser
 * enter database port: 3306 (same as one you provided while configurating database)
-* enter database username: admin
-* enter database password: admin
+* enter database username: root
+* enter database password: root
 
 After that you should be able to access Scada-LTS via web browser by typing in search bar `localhost:8080/Scada-LTS`
 

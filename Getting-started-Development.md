@@ -100,7 +100,7 @@ When installing Java remember to set **Will be installed on local hard drive** o
 
 2. On the bottom of this text file add two lines from below:
 
-    `export CATALINA_HOME="/absolute_path_to_installer/linux-installer-1.2.0/tomcat64/server"`
+    `export CATALINA_HOME="/absolute_path_to_installer/linux-installer-1.2.0/tomcat64/server"`  
     `export JAVA_HOME="/absolute_path_to_installer/linux-installer-1.2.0/java/jdk"`
 
 3. After all that type in terminal:
@@ -126,9 +126,9 @@ To add enviromental variables in Windows operating system:
 
     For CATALINA_HOME it should look like this:
 
-    <img width="460" alt="image" src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/2d640440-e562-4c3c-b4e5-7a161825cd89">
+    <img width="461" alt="image" src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/62dc174e-349f-4a8e-be10-9a9aa14d9f91">
 
-    > **NOTE: Remember** to use your own paths, for Catalina it's Scada-LTS installation location in tomcat folder.
+    > **NOTE: Remember** to use your own paths, for Catalina it's path to tomcat folder inside Scada-LTS installation location.
 
 # 3. Node.js [↑↑↑](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#table-of-contents)
 ## Linux

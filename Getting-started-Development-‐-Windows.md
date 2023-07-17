@@ -1,0 +1,316 @@
+
+# Table of Contents
+[1. Scada-LTS](#1-scada-lts-installation-using-installer-)
+
+* [Java - Installation](#java---installation-)
+
+* [Scada-LTS - Installation](#scada-lts---installation-)
+
+    * [Scada-LTS - Using installer](#scada-lts---using-installer-)
+
+    * [Tomcat - Configuration](#tomcat---configuration-)
+
+    * [jSerialComm - Configuration](#jserialcomm---configuration-)
+
+    * [Enviroment variables](#enviroment-variables-)
+
+[2. Database](#2-database-)
+
+* [MySQL Client](#mysql-client-)
+
+    * [DBeaver - Installation](#dbeaver---installation-)
+
+    * [DBeaver - Configuration](#dbeaver---configuration-)
+
+* [MySQL Server - Configuration](#mysql-server---configuration-)
+
+[3. IntelliJ](#3-intellij-)
+
+* [Node.js](#nodejs-)
+
+* [Troubleshoot](#troubleshoot-)
+
+[4. Docker compose](#4-docker-compose-) 
+
+* [Troubleshoot](#troubleshoot--1)
+
+# Current technology stack table:
+| Technology | Version | Description |
+| :--- | :---: | --- |
+| Java | 11 | Base programic language |
+| Gradle | 7.1 | Tool for building the application |
+| Tomcat | 9.0.75 | Servlet server for application |
+| MySQL Server | 8.0.33 | Database server for data persistence |
+| MySQL Client | DBeaver 23.1.2<br /> or newer | Database client |
+| Node.js | 14.20.1 | JavaScript runtime for New UI |
+| Git | 2.17.1 | Version control for source code |
+| Windows | 7/10/11 | Operating system (Must be updated to latest version ) |
+
+
+# 1. Scada-LTS Installation using installer [↑↑↑](#table-of-contents) 
+
+## Java - Installation [↑↑↑](#table-of-contents)
+
+The base project is written in Java. So to start development a new features to Scada-LTS you need to install Java Development Kit (JDK). Download [microsoft-jdk-11.0.18-windows-x64.msi](https://aka.ms/download-jdk/microsoft-jdk-11.0.18-windows-x64.msi) file and run;
+
+When installing Java remember to set **Will be installed on local hard drive** on **Set JAVA_HOME variable**.
+
+<img width="380" alt="image" src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/afcdc98f-c39f-44a7-8ff1-c6c6865f5410">
+
+## Scada-LTS - Installation [↑↑↑](#table-of-contents)
+
+### Scada-LTS - Using installer [↑↑↑](#table-of-contents)
+
+1. Go to https://github.com/SCADA-LTS/windows-installer and select [releases](https://github.com/SCADA-LTS/windows-installer/releases) tab and then download latest **Beta** release to desired folder.
+
+    > NOTE: There always be two versions of standalone installer, beta and non-beta. For development we recommend using Beta version. Non-beta version might be more stable but may not include some important features that are necessery for development.
+
+2. Launch the installer.
+
+    > NOTE: if blue Windows Defender SmartScreen pop-up appears select "More info" and "Run anyway"
+
+3. Installer will ask for initial Tomcat configuration. Use example data from below:
+
+    * Tomcat HTTP Port: `8080`
+    * Username: `root`
+    * Password: `root`
+
+    > NOTE: Installed database is available on port 3308.
+
+### Tomcat - Configuration [↑↑↑](#table-of-contents)
+
+#### Deleting unnecessary content from context.xml file.
+
+1. Locate context.xml file. Default path is: C:\Program Files\Scada-LTS\tomcat\conf.
+
+2. Open it with any available text editor.
+
+3. Delete whole `<Resource>` block. File should look similar to image below:
+
+<img width="450" alt="image" src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/f6eedfcf-bed6-4549-9a4e-2c13e626a9ed">
+
+4. Save file and you are done. This should help with database information mismatch.
+
+### jSerialComm - Configuration [↑↑↑](#table-of-contents)
+
+Scada-LTS installer automatically installs jSerialComm.jar to your project. This .jar file will automatically select and load the correct native jSerialComm library for your platform and architecture.
+
+In case of any problems with this library we refer to [official sources](https://fazecast.github.io/jSerialComm/) and their [Troubleshoot](https://github.com/Fazecast/jSerialComm/wiki/Troubleshooting) section.
+
+### Enviroment variables [↑↑↑](#table-of-contents)  
+    
+#### System - Configuration of Enviroment variables
+
+To add enviroment variables in Windows operating system:
+
+1. (**WIN 11**) Type in bottom search bar "Edit the system enviroment variables", press *Enter* and window should pop up.   
+    (**WIN 10**) On the Windows taskbar, right-click the **Windows** icon and select **System**. In the **Settings** window, under **Related Settings**, click **Advanced system settings**.
+
+2. Select _Enviroment Variables..._ from the bottom of the window.
+
+    > NOTE: Do steps below only if you don't see CATALINA_HOME variable in the bottom list.
+
+3. Press *New...* at the bottom of the window.
+
+    For CATALINA_HOME it should look like this:
+
+    <img width="461" alt="image" src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/62dc174e-349f-4a8e-be10-9a9aa14d9f91">
+
+    > **NOTE: Remember** to use your own paths, for Catalina it's path to tomcat folder inside Scada-LTS installation location.
+
+***
+
+# 2. Database [↑↑↑](#table-of-contents)
+
+## MySQL Client [↑↑↑](#table-of-contents) 
+
+### DBeaver - Installation [↑↑↑](#table-of-contents) 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Download [Windows DBeaver Installer](https://dbeaver.io/files/dbeaver-ce-latest-x86_64-setup.exe), run it and wait for it to finish. To launch it use desktop icon.  
+
+***
+
+### DBeaver - Configuration [↑↑↑](#table-of-contents) 
+
+> NOTE: Before configurating DBeaver make sure that your MySQL Server is turned on.
+
+1. In top left corner of DBeaver window click on ![image](https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/fac729fd-9fba-4039-9ad8-192bd01e86ae) icon to add "New database connection".
+
+![image](https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/c7ad2854-ed02-4ff7-8028-c1553870f18a)
+
+2. Select MySQL and press 'Next' button.
+
+<img src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/8f466fdd-06ee-48a8-b3d4-b25638539268" width="450">
+
+3. Set port 3308 and click on 'Finish'. If the drivers have not been installed before, the program will suggest downloading and installing, click ok:
+
+<img src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/7bc64b2f-dc2f-4821-9d44-0267778b6636" width="450">
+
+4. If you have set password for root, you have to enable _allowPublicKeyRetrieval_ in Connection Settings window in Driver properties tab.
+
+<img src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/7f5216da-cc8d-43e7-9c81-a282e4a0345e" width="450">
+
+5. Press _Test connection_ button on the bottom left corner of the window. If everything is set up correctly the following window should pop up.
+
+<img width="224" alt="image" src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/21eca9df-03b7-408c-8eaf-086eb443c463">
+
+***
+
+## MySQL Server - Configuration [↑↑↑](#table-of-contents) 
+
+
+* ### Setting password for root
+
+1. In DBeaver at left side in **Database Navigator** tab right-click on **scadalts** and select **Set as default**.
+
+<img src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/d14ccf38-f6f5-4a9a-8c2d-4e98a5838f2f" width="450">
+
+2. In tool bar located on top press dropdown arrow next to **SQL** and select **New SQL script**, script window should appear on the right.
+
+<img src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/a9064bdf-2b99-4aec-97b1-5c8dbbc8f212" width="450">
+
+3. Copy two lines from below to script execution window and press **Execute SQL script** icon (<img width="11" alt="image" src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/e182eccd-0141-43ce-8ab5-3dcd0cbfab47">)
+
+    ```sql
+    ALTER USER 'root'@'localhost' IDENTIFIED BY 'root';
+    FLUSH PRIVILEGES;
+    ```  
+![image](https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/a5f6089d-ac1d-4956-a02f-4b5a362f5299)
+
+4. After these steps password for root should be set.
+
+* ### Changing default database port to 3306
+
+1. Navigate to your Scada-LTS installation location, head to mysql folder (Default path: `C:\Program Files\Scada-LTS\mysql`) and edit **my.ini** file with any text editor.
+
+2. Change `port=XXXX` to `port=3306`
+
+3. This will help with running application correctly in IntelliJ software.
+
+* ### Restarting MySQL server after modifications.
+
+Scada installer should have created two icons on your desktop called **Start/Stop MySQL Community Server 8.0**. In order to restart your MySQL server:
+
+1. Run **Stop MySQL Community Server 8.0** as administrator.
+
+2. And than run **Start MySQL Community Server 8.0** as administrator.
+
+    This should apply all changes you have made to MySQL server.
+
+# 3. IntelliJ [↑↑↑](#table-of-contents)
+
+1. Download desired version of IntelliJ [here](https://www.jetbrains.com/idea/download/?section=windows), run it and wait for installation to finish.
+
+2. After installation is completed, on welcome screen select "Create New Project" and select "Get from VCS".
+
+3. Choose repository URL and use Git Version Control. Paste the URL of the Scada-LTS project from below and click "Clone" button.
+
+    `https://github.com/SCADA-LTS/Scada-LTS.git`
+
+    > If there is a privilege dialog, click "Trust this project" button to load the gradle configuration.  
+    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gradle will load the dependencies and prepare project for development. (It may take a while)
+
+4. After everything loads, in Project tab, go to gradle > wrapper > gradle-wrapper.properties and change version of your gradle to 7.1.
+
+## Node.js [↑↑↑](#table-of-contents)
+
+To install Node.js on Windows:
+
+1. Download Node.js v14.20.1 intaller from this website: https://nodejs.org/dist/v14.20.1/node-v14.20.1-x64.msi
+
+2. Launch installer, choose install location.
+
+3. When this window appears remember to choose "Will be installed on local hard drive" on *Add to PATH*.
+
+<img width="381" alt="image" src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/f2ebe8e3-76e0-4a00-8325-bbef9639fbe8">
+
+4. Proceed until installation is finished.
+
+## Troubleshoot [↑↑↑](#table-of-contents)
+
+### Invalid Gradle JDK configuration found
+
+1. In IntelliJ project in top left corner, go to File > Settings.
+
+2. Type Gradle in search bar.
+
+<img src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/d4ceb448-d6f8-48d5-8cc0-25476474d95f" width="450">
+
+3. In the Gradle JVM dropdown list select correct version of JDK and press OK.
+
+### Problem with SDK
+
+e.g.:  
+<img src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/c57300f9-432b-400a-9fdb-00f149581e18" width="450">
+
+1. In IntelliJ, in Project bar right-click on Scada-LTS and select _Open Module Settings_.
+
+2. In Project Structure window on left side select _Project_.
+
+<img src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/3f138a09-2939-4c5a-9859-d1aea1c51bb1" width="450">
+
+3. Select correct version of SDK from dropdown list marked on image above and press OK.
+
+
+# 4. Docker-compose [↑↑↑](#table-of-contents)
+
+## Installing docker compose
+
+1. Go to https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe and download **Docker Desktop Installer**
+
+2. Launch installer.
+
+3. Mark "Use WSL 2 instead of Hyper-V (recommended)" checkbox, otherwise you might have problems with virtualization.
+
+    > NOTE: If you don't see the checkbox and you are having trouble launching Docker, go to [Troubleshoot](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development#troubleshoot) section below.
+
+4. Wait until insallation is finished and restart your PC.
+
+## Launching docker-compose
+
+1. Download [docker-compose.yml](https://raw.githubusercontent.com/SCADA-LTS/Scada-LTS/develop/docker-compose.yml) file to desired folder.
+
+2. Right click on the folder where your _docker-compose.yml_ file is and press _Open in Windows Terminal_ and run:
+```console
+docker-compose up database
+```
+3. In second terminal and same location:
+```console
+docker-compose up scadalts
+```   
+> NOTE: You have to wait for `docker-compose up database` to finish, otherwise errors may appear.
+
+After setup is finished you should be able to access Scada-LTS via web browser by typing `localhost:8080/Scada-LTS` URL in search bar.
+
+## Troubleshoot [↑↑↑](#table-of-contents)
+
+Most common problem with Docker is disabled Virtualization, to turn it on you have to make sure that your processor supports virtualization and turn it on in BIOS settings. 
+
+For Intel Processors virtualization technology in BIOS should be called:
+
+* Virtualization Technology (VT-x)  
+or  
+* Intel Virtualization Technology (Intel VT)  
+
+For AMD Processors virtualization technology in BIOS should be called:
+
+* AMD Virtualization (AMD-V)  
+or  
+* AMD SVM (Secure Virtual Machine)
+
+To check where exactly to look for such setting in BIOS check check documentation of your motherboard/laptop manufacturer.
+
+> NOTE: For basic intructions how to enable virtualization you can try visiting [this](https://support.bluestacks.com/hc/en-us/articles/360058102252-How-to-enable-Virtualization-VT-on-Windows-10-for-BlueStacks-5) website and follow the instructions.
+
+:warning: **Remember** to follow docker's instructions firstly, if they don't help proceed with further instructions.
+
+If your docker doesn't work after first executing its instructions, you can try enabling and disabling certain Windows features.
+
+* **Windows 10** - Enabling features from image below might help with virtualization errors.
+
+If there is "Hyper-V" feature on your list, disable it.  
+
+<img src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/e40ac46d-5724-4a74-960b-c40106a85a1e" width="450">  
+
+To enter Windows features window type in bottom search bar "Turn Windows features on or off" and press enter.

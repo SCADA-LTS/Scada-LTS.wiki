@@ -12,15 +12,13 @@
 
     * [jSerialComm - Configuration](#jserialcomm---configuration-)
 
-    * [Enviroment variables](#enviroment-variables-)
-
 [2. Database](#2-database-)
 
 * [MySQL Client](#mysql-client-)
 
-    * [DBeaver - Installation](#dbeaver---installation-)
+    * [Installation](#installation-)
 
-    * [DBeaver - Configuration](#dbeaver---configuration-)
+    * [Configuration](#configuration-)
 
 * [MySQL Server - Configuration](#mysql-server---configuration-)
 
@@ -30,7 +28,11 @@
 
 * [Troubleshoot](#troubleshoot-)
 
-[4. Docker compose](#4-docker-compose-) 
+[4. Docker Compose](#4-docker-compose-) 
+
+* [Installation](#installation-)
+
+* [Launching](#launching-)
 
 * [Troubleshoot](#troubleshoot--1)
 
@@ -79,26 +81,6 @@ When installing Java remember to set **Will be installed on local hard drive** o
 
 ### Tomcat - Configuration [↑↑↑](#table-of-contents)
 
-#### Deleting unnecessary content from context.xml file.
-
-1. Locate context.xml file. Default path is: C:\Program Files\Scada-LTS\tomcat\conf.
-
-2. Open it with any available text editor.
-
-3. Delete whole `<Resource>` block. File should look similar to image below:
-
-<img width="450" alt="image" src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/f6eedfcf-bed6-4549-9a4e-2c13e626a9ed">
-
-4. Save file and you are done. This should help with database information mismatch.
-
-### jSerialComm - Configuration [↑↑↑](#table-of-contents)
-
-Scada-LTS installer automatically installs jSerialComm.jar to your project. This .jar file will automatically select and load the correct native jSerialComm library for your platform and architecture.
-
-In case of any problems with this library we refer to [official sources](https://fazecast.github.io/jSerialComm/) and their [Troubleshoot](https://github.com/Fazecast/jSerialComm/wiki/Troubleshooting) section.
-
-### Enviroment variables [↑↑↑](#table-of-contents)  
-    
 #### System - Configuration of Enviroment variables
 
 To add enviroment variables in Windows operating system:
@@ -118,19 +100,36 @@ To add enviroment variables in Windows operating system:
 
     > **NOTE: Remember** to use your own paths, for Catalina it's path to tomcat folder inside Scada-LTS installation location.
 
+
+#### Deleting unnecessary content from context.xml file.
+
+1. Locate context.xml file. Default path is: C:\Program Files\Scada-LTS\tomcat\conf.
+
+2. Open it with any available text editor.
+
+3. Delete whole `<Resource>` block. File should look similar to image below:
+
+<img width="450" alt="image" src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/f6eedfcf-bed6-4549-9a4e-2c13e626a9ed">
+
+4. Save file and you are done. This should help with database information mismatch.
+
+### jSerialComm - Configuration [↑↑↑](#table-of-contents)
+
+Scada-LTS installer automatically installs jSerialComm.jar to your project. This .jar file will automatically select and load the correct native jSerialComm library for your platform and architecture.
+
+In case of any problems with this library we refer to [official sources](https://fazecast.github.io/jSerialComm/) and their [Troubleshoot](https://github.com/Fazecast/jSerialComm/wiki/Troubleshooting) section.
+
 ***
 
 # 2. Database [↑↑↑](#table-of-contents)
 
 ## MySQL Client [↑↑↑](#table-of-contents) 
 
-### DBeaver - Installation [↑↑↑](#table-of-contents) 
+### Installation [↑↑↑](#table-of-contents) 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Download [Windows DBeaver Installer](https://dbeaver.io/files/dbeaver-ce-latest-x86_64-setup.exe), run it and wait for it to finish. To launch it use desktop icon.  
 
-***
-
-### DBeaver - Configuration [↑↑↑](#table-of-contents) 
+### Configuration [↑↑↑](#table-of-contents) 
 
 > NOTE: Before configurating DBeaver make sure that your MySQL Server is turned on.
 
@@ -253,9 +252,9 @@ e.g.:
 3. Select correct version of SDK from dropdown list marked on image above and press OK.
 
 
-# 4. Docker-compose [↑↑↑](#table-of-contents)
+# 4. Docker Compose [↑↑↑](#table-of-contents)
 
-## Installing docker compose
+## Installation [↑↑↑](#table-of-contents)
 
 1. Go to https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe and download **Docker Desktop Installer**
 
@@ -267,7 +266,7 @@ e.g.:
 
 4. Wait until insallation is finished and restart your PC.
 
-## Launching docker-compose
+## Launching [↑↑↑](#table-of-contents)
 
 1. Download [docker-compose.yml](https://raw.githubusercontent.com/SCADA-LTS/Scada-LTS/develop/docker-compose.yml) file to desired folder.
 

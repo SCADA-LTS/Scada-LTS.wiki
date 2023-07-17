@@ -1,4 +1,4 @@
-# Getting started Development - Linux
+# Table of contents
 [1. Scada-LTS Installation using standalone installer](#1-scada-lts-installation-using-installer-)
 
 * [Enviroment variables](#enviroment-variables-)

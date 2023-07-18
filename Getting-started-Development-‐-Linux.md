@@ -19,6 +19,22 @@
 
 [4. Docker compose](#4-docker-compose-)
 
+* [Installation](#installing-docker-compose-)
+
+* [Launching](#launching-docker-compose-)
+
+* [Uninstallation](#uninstalling-docker-compose-)
+
+[5. Tips for developers](#5-tips-for-developers-)  
+
+* [Gradle Tasks](#gradle-tasks-)
+
+* [IntelliJ plugins](#intellij-plugins-)
+
+    * [Sonarlint](#sonarlint)
+
+[6. SeroUtils library license](#6-seroutils-library-license-)
+
 # Current technology stack table:
 | Technology | Version | Description |
 | :--- | :---: | --- |
@@ -182,13 +198,13 @@ sudo usermod -a -G tty username
 
 ***
 
-# 4. Docker-compose [↑↑↑](#table-of-contents)
+# 4. Docker Compose [↑↑↑](#table-of-contents)
 
 To check if you have any version of docker installed, run command from below in terminal.  
 ```console
 dpkg -l | grep -i docker
 ```
-## Installing docker compose
+## Installing docker Compose [↑↑↑](#table-of-contents)
 1. Start with commands below to update the `apt` package index:
 ```console
 sudo apt-get update
@@ -223,7 +239,7 @@ sudo usermod -aG docker user_name
 ```
 > `user_name` is the username of user you want to be able to launch docker-compose.
 
-## Launching docker-compose
+## Launching Docker Compose [↑↑↑](#table-of-contents)
 
 1. Download [docker-compose.yml](https://raw.githubusercontent.com/SCADA-LTS/Scada-LTS/develop/docker-compose.yml) file to desired folder.
 
@@ -237,7 +253,7 @@ docker-compose up scadalts
 ```
 > NOTE: You have to wait for `docker-compose up database` to finish, otherwise errors may appear.
 
-## Uninstalling docker compose
+## Uninstalling Docker Compose [↑↑↑](#table-of-contents)
 
 To uninstall all files related to docker use these two commands below:
 ```console
@@ -261,3 +277,43 @@ If you deleted everything correctly command below should return nothing.
 dpkg -l | grep -i docker
 ```
 ***
+
+# 5. Tips for developers [↑↑↑](#table-of-contents)
+
+## Building the application [↑↑↑](#table-of-contents)
+
+To build the application on your own environment you can use Gradle.We provide example scripts that can be used inside Scada-LTS project to perform specific operations. Commands with their explanations are listed below.
+
+### Gradle Tasks [↑↑↑](#table-of-contents)
+
+To run Gradle Task you have to use gradle version 7 or similar with Java version 11. It should also work on other versions but you have to change the targetVersion in build.gradle file.
+
+| Command                         | Explanation                                                                                          |
+| ------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `gradle war`                    | Build Scada-LTS war file                                                                             |
+| `gradle run`                    | Launch Tomcat instance                                                                               |
+| `gradle runDebug`               | Launch Tomcat instance in debug mode, ability to plug debugger into the Tomcat port and use it       |
+| `gradle buildRunDebugProd`      | Build and start production version of Scada-LTS application                                          |
+| `gradle buildRunDebugDev`       | Build and start developer version of Scada-LTS application                                           |
+| `gradle test`                   | Launch Backend Unit Tests                                                                            |
+| `gradle scadalts-ui::testUi`    | Launch Frontend Unit Tests                                                                           |
+
+## IntelliJ plugins [↑↑↑](#table-of-contents)
+
+### Sonarlint
+
+1. In any IntelliJ project go to: File > Settings > Plugins and select Marketplace.
+
+2. In search bar type Sonarlint an press Install next to it.
+
+3. IntelliJ will ask you to restart it. 
+
+4. After restart your plugin is set and ready to go.
+
+# 6. SeroUtils library license [↑↑↑](#table-of-contents)
+
+Matthew Lohbihler [matthew@serotonin.ai](mailto:matthew@serotonin.ai) has granted us permission to use the SeroUtils.jar library for ScadaLTS team. ScadaLTS team can use the code seroUtils without limitation.
+
+Fragement with the correspondence of Grzegorz Bylica and Matthew Lohbihler:
+
+> "(...) The good news is that you may hereby and without limitation use the seroUtils code as you like. (...)"

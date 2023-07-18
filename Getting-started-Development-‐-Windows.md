@@ -36,6 +36,17 @@
 
 * [Troubleshoot](#troubleshoot--1)
 
+[5. Tips for developers](#5-tips-for-developers-)  
+
+* [Gradle Tasks](#gradle-tasks-)
+
+* [Error: Address already in use - Solution](#error-address-already-in-use---terminating-opensdk-processes-)
+
+* [IntelliJ plugins](#intellij-plugins-)
+
+    * [Sonarlint](#sonarlint)
+
+[6. SeroUtils library license](#6-seroutils-library-license-)
 # Current technology stack table:
 | Technology | Version | Description |
 | :--- | :---: | --- |
@@ -112,6 +123,18 @@ To add enviroment variables in Windows operating system:
 <img width="450" alt="image" src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/f6eedfcf-bed6-4549-9a4e-2c13e626a9ed">
 
 4. Save file and you are done. This should help with database information mismatch.
+
+#### Setting start up type to manual for Tomcat service
+
+After installing Scada on Windows you should have 4 icons on desktop. One of the is service manager. To turn on manual start up:
+
+1. Launch **Scada-LTS service manager** 
+
+2. Go to general tab and select **manual** from **Startup type:** droplist.
+
+<img width="450" alt="image" src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/530898d6-26c6-4348-b629-8d3655eb5690">
+
+3. Now you shouldn't have problem with launching and controlling Tomcat from IntelliJ level.
 
 ### jSerialComm - Configuration [↑↑↑](#table-of-contents)
 
@@ -252,6 +275,7 @@ e.g.:
 3. Select correct version of SDK from dropdown list marked on image above and press OK.
 
 
+
 # 4. Docker Compose [↑↑↑](#table-of-contents)
 
 ## Installation [↑↑↑](#table-of-contents)
@@ -313,3 +337,55 @@ If there is "Hyper-V" feature on your list, disable it.
 <img src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/e40ac46d-5724-4a74-960b-c40106a85a1e" width="450">  
 
 To enter Windows features window type in bottom search bar "Turn Windows features on or off" and press enter.
+
+# 5. Tips for developers [↑↑↑](#table-of-contents)
+
+## Building the application [↑↑↑](#table-of-contents)
+
+To build the application on your own environment you can use Gradle.We provide example scripts that can be used inside Scada-LTS project to perform specific operations. Commands with their explanations are listed below.
+
+### Gradle Tasks [↑↑↑](#table-of-contents)
+
+To run Gradle Task you have to use gradle version 7 or similar with Java version 11. It should also work on other versions but you have to change the targetVersion in build.gradle file.
+
+| Command                         | Explanation                                                                                          |
+| ------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `gradle war`                    | Build Scada-LTS war file                                                                             |
+| `gradle run`                    | Launch Tomcat instance                                                                               |
+| `gradle runDebug`               | Launch Tomcat instance in debug mode, ability to plug debugger into the Tomcat port and use it       |
+| `gradle buildRunDebugProd`      | Build and start production version of Scada-LTS application                                          |
+| `gradle buildRunDebugDev`       | Build and start developer version of Scada-LTS application                                           |
+| `gradle test`                   | Launch Backend Unit Tests                                                                            |
+| `gradle scadalts-ui::testUi`    | Launch Frontend Unit Tests                                                                           |
+
+## Error: Address already in use - terminating OpenSDK processes [↑↑↑](#table-of-contents)
+
+This error occurs when you try to start new instance of Scada-LTS while other Java virtual machine is still working. This error occurs only in Widnows and there is easy fix for it:
+
+1. Open task manager (You can use this key combination: Ctrl+shift+esc)
+
+2. Look for **OpenJDK** processes and terminate them. Example:
+
+<img width="450" alt="image" src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/a84b96b4-75b5-4881-938a-377ad1e28656">
+
+3. After that, you should be able to launch Scada-LTS with no error.
+
+## IntelliJ plugins [↑↑↑](#table-of-contents)
+
+### Sonarlint
+
+1. In any IntelliJ project go to: File > Settings > Plugins and select Marketplace.
+
+2. In search bar type Sonarlint an press Install next to it.
+
+3. IntelliJ will ask you to restart it. 
+
+4. After restart your plugin is set and ready to go.
+
+# 6. SeroUtils library license [↑↑↑](#table-of-contents)
+
+Matthew Lohbihler [matthew@serotonin.ai](mailto:matthew@serotonin.ai) has granted us permission to use the SeroUtils.jar library for ScadaLTS team. ScadaLTS team can use the code seroUtils without limitation.
+
+Fragement with the correspondence of Grzegorz Bylica and Matthew Lohbihler:
+
+> "(...) The good news is that you may hereby and without limitation use the seroUtils code as you like. (...)"

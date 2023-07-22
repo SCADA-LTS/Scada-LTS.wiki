@@ -274,9 +274,32 @@ e.g.:
 
 3. Select correct version of SDK from dropdown list marked on image above and press OK.
 
+### Granting Access to a Scada-LTS Folder
 
+1. Go to Scada-LTS folder location. (Default path: C:\Program Files)
 
-# 4. Docker Compose [↑↑↑](#table-of-contents)
+2. Right click on Scada-LTS folder and select **Properties**.
+
+3. Go to **Security** tab and press **Edit...**.  
+![image](https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/e31aa38d-aca0-4e47-b0a0-790765b39b98)
+
+    If you don't see the user you want to grant access to on the list **Group or user names:**, you can add it by following instructons below:
+
+    * In the **Edt...** menu press **Add...**
+
+    * In the **Enter the object names to select** area type your user's name and press Check Names and press **Ok**.
+
+    ![Animation](https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/e90021de-8718-4896-870d-864669830cdb)
+
+4. Select from the **Group or user names:** list, the user to whom you want to grant access.
+
+5. In **Permissions for _username_** tab mark **Modify, Read & Execute, List Folder Contents, Read, Write** in **Allow** column, than press **Apply** and **OK**.
+
+![Animation2](https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/30daded9-af43-4383-8815-f47937406417)
+
+6. Wait for the window, that is executing granting access to disapear and you are done.
+
+# 4. Docker Compose [↑↑↑][↑↑↑](#table-of-contents)
 
 ## Installation [↑↑↑](#table-of-contents)
 

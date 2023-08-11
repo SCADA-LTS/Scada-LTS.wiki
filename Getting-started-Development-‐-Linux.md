@@ -49,7 +49,14 @@
 
 # 1. Scada-LTS Installation using installer [↑↑↑](#table-of-contents) 
 
-Go to https://github.com/SCADA-LTS/linux-installer and follow the instructions in the README.
+To install Scada-LTS go to the [windows-installer](https://github.com/SCADA-LTS/linux-installer) website and follow the instructions in the README. 
+
+**In the development environment it is important to set the default parameters for the database:**
+
+- Database port: 3306;
+- Database user: root;
+- Database password: root;
+- Database root password: root;
 
 ***
 

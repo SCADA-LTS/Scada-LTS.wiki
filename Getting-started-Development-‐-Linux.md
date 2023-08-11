@@ -49,32 +49,7 @@
 
 # 1. Scada-LTS Installation using installer [↑↑↑](#table-of-contents) 
 
-1. Go to https://github.com/SCADA-LTS/linux-installer and select [releases](https://github.com/SCADA-LTS/linux-installer/releases) tab and then download latest release to desired folder.
-
-2. Go to location of downloaded installer and extract it.
-
-3. Start first script by using terminal and typing `./mysql_start.sh` inside extracted folder.  
-
-    Script will ask for some basic information to make configuration run correctly. Below is an example of the data that can be entered:  
-   * Port: 3306  
-   * Username: root  
-   * Password: root  
-   * root password: root  
-
-   After providing the information you should wait for the line confirming the correct setup of the database:  
-   `~/linux-installer-1.2.0/mysql/server/bin/mysqld: ready for connections. Version: '8.0.33'  socket: '/tmp/mysql.sock'  port: 3306  MySQL Community Server - GPL.`
-
-4. Start second terminal in the same folder and run `./tomcat_start.sh` script.
-
-    Similar to first script you will have to provide some information, example below:
-    * Enter port: 8080
-    * Enter username: tcuser
-    * Enter password: tcuser
-    * Enter database port: 3306
-    * Enter database username: root
-    * Enter database password: root
-
-    After that you should be able to access Scada-LTS via web browser by typing in search bar `localhost:8080/Scada-LTS`
+Go to https://github.com/SCADA-LTS/linux-installer and follow the instructions in the README.
 
 ***
 

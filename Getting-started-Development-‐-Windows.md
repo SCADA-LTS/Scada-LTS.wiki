@@ -2,11 +2,9 @@
 # Table of Contents
 [1. Scada-LTS](#1-scada-lts-installation-using-installer-)
 
-* [Java - Installation](#java---installation-)
-
 * [Scada-LTS - Installation](#scada-lts---installation-)
 
-    * [Scada-LTS - Using installer](#scada-lts---using-installer-)
+* [Scada-LTS - Configuration](#scada-lts---configuration-)
 
     * [Tomcat - Configuration](#tomcat---configuration-)
 
@@ -62,15 +60,18 @@
 
 # 1. Scada-LTS Installation using installer [↑↑↑](#table-of-contents) 
 
-## Java - Installation [↑↑↑](#table-of-contents)
-
-The base project is written in Java. So to start development a new features to Scada-LTS you need to install Java Development Kit (JDK). Download [microsoft-jdk-11.0.18-windows-x64.msi](https://aka.ms/download-jdk/microsoft-jdk-11.0.18-windows-x64.msi) file and run;
-
-When installing Java remember to set **Will be installed on local hard drive** on **Set JAVA_HOME variable**.
-
-<img width="380" alt="image" src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/afcdc98f-c39f-44a7-8ff1-c6c6865f5410">
-
 ## Scada-LTS - Installation [↑↑↑](#table-of-contents)
+
+To install Scada-LTS go to the [windows-installer](https://github.com/SCADA-LTS/windows-installer) website and follow the instructions in the README. 
+
+**In the development environment it is important to set the default parameters for the database:**
+
+- Database port: 3306;
+- Database user: root;
+- Database password: root;
+- Database Root password: root;
+
+## Scada-LTS - Configuration [↑↑↑](#table-of-contents)
 
 ### Scada-LTS - Using installer [↑↑↑](#table-of-contents)
 

@@ -64,13 +64,6 @@
 
 To install Scada-LTS go to the [windows-installer](https://github.com/SCADA-LTS/windows-installer) website and follow the instructions in the README. 
 
-**In the development environment it is important to set the default parameters for the database:**
-
-- Database port: 3306;
-- Database user: root;
-- Database password: root;
-- Database Root password: root;
-
 ## Scada-LTS - Configuration [↑↑↑](#table-of-contents)
 
 ### Scada-LTS - Using installer [↑↑↑](#table-of-contents)

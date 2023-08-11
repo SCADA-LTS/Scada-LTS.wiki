@@ -49,7 +49,7 @@
 
 # 1. Scada-LTS Installation using installer [↑↑↑](#table-of-contents) 
 
-To install Scada-LTS go to the [windows-installer](https://github.com/SCADA-LTS/linux-installer) website and follow the instructions in the README. 
+To install Scada-LTS go to the [linux-installer](https://github.com/SCADA-LTS/linux-installer) website and follow the instructions in the README. 
 
 **In the development environment it is important to set the default parameters for the database:**
 

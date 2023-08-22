@@ -64,25 +64,6 @@
 
 To install Scada-LTS go to the [windows-installer](https://github.com/SCADA-LTS/windows-installer) website and follow the instructions in the README. 
 
-### Scada-LTS - Using installer [↑↑↑](#table-of-contents)
-
-1. Go to https://github.com/SCADA-LTS/windows-installer and select [releases](https://github.com/SCADA-LTS/windows-installer/releases) tab and then download latest **Beta** release to desired folder.
-
-    > NOTE: There always be two versions of standalone installer, beta and non-beta. For development we recommend using Beta version. Non-beta version might be more stable but may not include some important features that are necessery for development.
-
-2. Launch the installer.
-
-    > NOTE: if blue Windows Defender SmartScreen pop-up appears select "More info" and "Run anyway"
-
-3. Installer will ask for initial Tomcat configuration. Use example data from below:
-
-    * Tomcat HTTP Port: `8080`
-    * Username: `root`
-    * Password: `root`
-
-    > NOTE: Installed database is available on port 3308.
-
-
 ## 1.2 Configuration [↑↑↑](#table-of-contents)
 
 ### Tomcat - Configuration [↑↑↑](#table-of-contents)

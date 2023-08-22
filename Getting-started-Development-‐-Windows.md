@@ -1,10 +1,10 @@
 
 # Table of Contents
-[1. Scada-LTS](#1-scada-lts-installation-using-installer-)
+[1. Scada-LTS](#1-scada-lts-)
 
-* [Scada-LTS - Installation](#scada-lts---installation-)
+* [1.1 Installation](#11-installation-)
 
-* [Scada-LTS - Configuration](#scada-lts---configuration-)
+* [1.2 Configuration](#12-configuration-)
 
     * [Tomcat - Configuration](#tomcat---configuration-)
 
@@ -12,35 +12,35 @@
 
 [2. Database](#2-database-)
 
-* [MySQL Client](#mysql-client-)
+* [2.1 MySQL Client](#21-mysql-client-)
 
     * [Installation](#installation-)
 
     * [Configuration](#configuration-)
 
-* [MySQL Server - Configuration](#mysql-server---configuration-)
+* [2.2 MySQL Server - Configuration](#22-mysql-server---configuration-)
 
 [3. IntelliJ](#3-intellij-)
 
-* [Node.js](#nodejs-)
+* [3.1 Node.js](#31-nodejs-)
 
-* [Troubleshoot](#troubleshoot-)
+* [3.2 Troubleshoot](#32-troubleshoot-)
 
 [4. Docker Compose](#4-docker-compose-) 
 
-* [Installation](#installation-)
+* [4.1 Installation](#41-installation-)
 
-* [Launching](#launching-)
+* [4.2 Launching](#42-launching-)
 
-* [Troubleshoot](#troubleshoot--1)
+* [4.3 Troubleshoot](#43-troubleshoot-)
 
 [5. Tips for developers](#5-tips-for-developers-)  
 
-* [Gradle Tasks](#gradle-tasks-)
+* [5.1 Gradle Tasks](#51-gradle-tasks-)
 
-* [Error: Address already in use - Solution](#error-address-already-in-use---terminating-opensdk-processes-)
+* [5.2 Error: Address already in use - Solution](#52-error-address-already-in-use---terminating-openjdk-processes-)
 
-* [IntelliJ plugins](#intellij-plugins-)
+* [5.3 IntelliJ plugins](#53-intellij-plugins-)
 
     * [Sonarlint](#sonarlint)
 
@@ -58,13 +58,11 @@
 | Windows | 7/10/11 | Operating system (Must be updated to latest version ) |
 
 
-# 1. Scada-LTS Installation using installer [↑↑↑](#table-of-contents) 
+# 1. Scada-LTS [↑↑↑](#table-of-contents) 
 
-## Scada-LTS - Installation [↑↑↑](#table-of-contents)
+## 1.1 Installation [↑↑↑](#table-of-contents)
 
 To install Scada-LTS go to the [windows-installer](https://github.com/SCADA-LTS/windows-installer) website and follow the instructions in the README. 
-
-## Scada-LTS - Configuration [↑↑↑](#table-of-contents)
 
 ### Scada-LTS - Using installer [↑↑↑](#table-of-contents)
 
@@ -83,6 +81,9 @@ To install Scada-LTS go to the [windows-installer](https://github.com/SCADA-LTS/
     * Password: `root`
 
     > NOTE: Installed database is available on port 3308.
+
+
+## 1.2 Configuration [↑↑↑](#table-of-contents)
 
 ### Tomcat - Configuration [↑↑↑](#table-of-contents)
 
@@ -140,7 +141,7 @@ In case of any problems with this library we refer to [official sources](https:/
 
 # 2. Database [↑↑↑](#table-of-contents)
 
-## MySQL Client [↑↑↑](#table-of-contents) 
+## 2.1 MySQL Client [↑↑↑](#table-of-contents) 
 
 ### Installation [↑↑↑](#table-of-contents) 
 
@@ -172,7 +173,7 @@ In case of any problems with this library we refer to [official sources](https:/
 
 ***
 
-## MySQL Server - Configuration [↑↑↑](#table-of-contents) 
+## 2.2 MySQL Server - Configuration [↑↑↑](#table-of-contents) 
 
 
 * ### Setting password for root
@@ -229,7 +230,7 @@ Scada installer should have created two icons on your desktop called **Start/Sto
 
 4. After everything loads, in Project tab, go to gradle > wrapper > gradle-wrapper.properties and change version of your gradle to 7.1.
 
-## Node.js [↑↑↑](#table-of-contents)
+## 3.1 Node.js [↑↑↑](#table-of-contents)
 
 To install Node.js on Windows:
 
@@ -243,7 +244,7 @@ To install Node.js on Windows:
 
 4. Proceed until installation is finished.
 
-## Troubleshoot [↑↑↑](#table-of-contents)
+## 3.2 Troubleshoot [↑↑↑](#table-of-contents)
 
 ### Invalid Gradle JDK configuration found
 
@@ -295,7 +296,7 @@ e.g.:
 
 # 4. Docker Compose [↑↑↑][↑↑↑](#table-of-contents)
 
-## Installation [↑↑↑](#table-of-contents)
+## 4.1 Installation [↑↑↑](#table-of-contents)
 
 1. Go to https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe and download **Docker Desktop Installer**
 
@@ -307,7 +308,7 @@ e.g.:
 
 4. Wait until insallation is finished and restart your PC.
 
-## Launching [↑↑↑](#table-of-contents)
+## 4.2 Launching [↑↑↑](#table-of-contents)
 
 1. Download [docker-compose.yml](https://raw.githubusercontent.com/SCADA-LTS/Scada-LTS/develop/docker-compose.yml) file to desired folder.
 
@@ -323,7 +324,7 @@ docker-compose up scadalts
 
 After setup is finished you should be able to access Scada-LTS via web browser by typing `localhost:8080/Scada-LTS` URL in search bar.
 
-## Troubleshoot [↑↑↑](#table-of-contents)
+## 4.3 Troubleshoot [↑↑↑](#table-of-contents)
 
 Most common problem with Docker is disabled Virtualization, to turn it on you have to make sure that your processor supports virtualization and turn it on in BIOS settings. 
 
@@ -361,7 +362,7 @@ To enter Windows features window type in bottom search bar "Turn Windows feature
 
 To build the application on your own environment you can use Gradle.We provide example scripts that can be used inside Scada-LTS project to perform specific operations. Commands with their explanations are listed below.
 
-### Gradle Tasks [↑↑↑](#table-of-contents)
+### 5.1 Gradle Tasks [↑↑↑](#table-of-contents)
 
 To run Gradle Task you have to use gradle version 7 or similar with Java version 11. It should also work on other versions but you have to change the targetVersion in build.gradle file.
 
@@ -375,7 +376,7 @@ To run Gradle Task you have to use gradle version 7 or similar with Java version
 | `gradle test`                   | Launch Backend Unit Tests                                                                            |
 | `gradle scadalts-ui::testUi`    | Launch Frontend Unit Tests                                                                           |
 
-## Error: Address already in use - terminating OpenSDK processes [↑↑↑](#table-of-contents)
+## 5.2 Error: Address already in use - terminating OpenJDK processes [↑↑↑](#table-of-contents)
 
 This error occurs when you try to start new instance of Scada-LTS while other Java virtual machine is still working. This error occurs only in Widnows and there is easy fix for it:
 
@@ -387,7 +388,7 @@ This error occurs when you try to start new instance of Scada-LTS while other Ja
 
 3. After that, you should be able to launch Scada-LTS with no error.
 
-## IntelliJ plugins [↑↑↑](#table-of-contents)
+## 5.3 IntelliJ plugins [↑↑↑](#table-of-contents)
 
 ### Sonarlint
 

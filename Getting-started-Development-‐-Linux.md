@@ -1,35 +1,42 @@
-# Table of contents
-[1. Scada-LTS Installation using standalone installer](#1-scada-lts-installation-using-installer-)
 
-* [Enviroment variables](#enviroment-variables-)
+# Table of Contents
+[1. Scada-LTS](#1-scada-lts-)
 
-* [jSerialComm - Configuration](#jserialcomm---configuration-)
+* [1.1 Installation](#11-installation-)
+
+* [1.2 Configuration](#12-configuration-)
+
+    * [Environment variables](#environment-variables-)
+
+    * [jSerialComm - Configuration](#jserialcomm---configuration-)
 
 [2. Database](#2-database-)
 
-* [MySQL Client](#mysql-client-)
+* [2.1 MySQL Client](#21-mysql-client-)
 
-    * [DBeaver - Installation](#dbeaver---installation-)
+    * [Installation](#installation-)
 
-    * [DBeaver - Configuration](#dbeaver---configuration-)
+    * [Configuration](#configuration-)
 
 [3. IntelliJ](#3-intellij-)
 
-* [Node.js](#nodejs-)
+* [3.1 Node.js](#31-nodejs-)
 
-[4. Docker compose](#4-docker-compose-)
+* [3.2 Troubleshoot](#32-troubleshoot-)
 
-* [Installation](#installing-docker-compose-)
+[4. Docker Compose](#4-docker-compose-) 
 
-* [Launching](#launching-docker-compose-)
+* [4.1 Installation](#41-installation-)
 
-* [Uninstallation](#uninstalling-docker-compose-)
+* [4.2 Launching](#42-launching-)
+
+* [4.3 Uninstall](#43-uninstall-)
 
 [5. Tips for developers](#5-tips-for-developers-)  
 
-* [Gradle Tasks](#gradle-tasks-)
+* [5.1 Gradle Tasks](#51-gradle-tasks-)
 
-* [IntelliJ plugins](#intellij-plugins-)
+* [5.2 IntelliJ plugins](#52-intellij-plugins-)
 
     * [Sonarlint](#sonarlint)
 
@@ -47,7 +54,10 @@
 | Git | 2.17.1 | Version control for source code |
 | Linux | Ubuntu-based | Operating system |
 
-# 1. Scada-LTS Installation using installer [↑↑↑](#table-of-contents) 
+
+# 1. Scada-LTS [↑↑↑](#table-of-contents) 
+
+## 1.1 Installation [↑↑↑](#table-of-contents)
 
 To install Scada-LTS go to the [linux-installer](https://github.com/SCADA-LTS/linux-installer) website and follow the instructions in the README. 
 
@@ -60,9 +70,12 @@ To install Scada-LTS go to the [linux-installer](https://github.com/SCADA-LTS/li
 
 ***
 
-## Enviroment variables [↑↑↑](#table-of-contents)
 
-### System - Configuration of enviroment variables
+## 1.2 Configuration [↑↑↑](#table-of-contents)
+
+### Environment variables [↑↑↑](#table-of-contents)
+
+### System - Configuration of environment variables
 
 1. You will have to add PATH for Java and Catalina in `~/.bashrc` file using any available text editor e.g.:
     ```console
@@ -85,8 +98,6 @@ To install Scada-LTS go to the [linux-installer](https://github.com/SCADA-LTS/li
 
     This will reload Enviroment variables.
 
-***
-
 ## jSerialComm - Configuration [↑↑↑](#table-of-contents)
 
 More information about jSerialComm: https://fazecast.github.io/jSerialComm/
@@ -102,13 +113,13 @@ sudo usermod -a -G tty username
 
 # 2. Database [↑↑↑](#table-of-contents)
 
-## MySQL Client [↑↑↑](#table-of-contents) 
+## 2.1 MySQL Client [↑↑↑](#table-of-contents) 
 
-### DBeaver - Installation [↑↑↑](#table-of-contents) 
+### Installation [↑↑↑](#table-of-contents) 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Download [Linux DBeaver Installer](https://dbeaver.io/files/dbeaver-ce_latest_amd64.deb), run it and wait for it to finish.  To launch it type `dbeaver` in console.
 
-### DBeaver - Configuration [↑↑↑](#table-of-contents) 
+### Configuration [↑↑↑](#table-of-contents) 
 
 > NOTE: Before configurating DBeaver make sure that your MySQL Server is turned on.
 
@@ -118,25 +129,25 @@ sudo usermod -a -G tty username
 
 2. Select MySQL and press 'Next' button.
 
-<img src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/8f466fdd-06ee-48a8-b3d4-b25638539268" width="450">
+<img src="https://github.com/SCADA-LTS/Scada-LTS/assets/35842300/c4e2c7c8-5a86-4c0b-9ab6-ac2edd503b27" width="600">
 
-3. Set port 3308 and click on 'Finish'. If the drivers have not been installed before, the program will suggest downloading and installing, click ok:
+3. Set port 3306 password root and click on 'Finish'. If the drivers have not been installed before, the program will suggest downloading and installing, click ok:
 
-<img src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/7bc64b2f-dc2f-4821-9d44-0267778b6636" width="450">
+<img src="https://github.com/SCADA-LTS/Scada-LTS/assets/35842300/abc80fdf-2f60-48d7-8ec3-284c29a6688a" width="600">
 
 4. If you have set password for root, you have to enable _allowPublicKeyRetrieval_ in Connection Settings window in Driver properties tab.
 
-<img src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/7f5216da-cc8d-43e7-9c81-a282e4a0345e" width="450">
+<img src="https://github.com/SCADA-LTS/Scada-LTS/assets/35842300/07f02fe3-fbc3-400a-a760-12f7afda5c6d" width="600">
 
 5. Press _Test connection_ button on the bottom left corner of the window. If everything is set up correctly the following window should pop up.
 
-<img width="224" alt="image" src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/21eca9df-03b7-408c-8eaf-086eb443c463">
+<img width="400" alt="image" src="https://github.com/SCADA-LTS/Scada-LTS/assets/35842300/bf035358-069d-4000-b456-64e7f19a2a2e">
 
 ***
 
 # 3. IntelliJ [↑↑↑](#table-of-contents)
 
-1. Download desired version of IntelliJ [here](https://www.jetbrains.com/idea/download/?section=linux).
+1. Download desired version of IntelliJ [here](https://www.jetbrains.com/idea/download/?section=linux). If you do not have a license, download the "IntelliJ IDEA Community Edition".
 
 2. Put it in freshly made folder and extract it.
 
@@ -148,12 +159,21 @@ sudo usermod -a -G tty username
 
 4. Go inside extracted folder, then to `bin` folder and run `./idea.sh` script.
 
+5. After installation is completed, on welcome screen select "Create New Project" and select "Get from VCS".
 
-5. Intellij is set up and ready to use.
+6. Choose repository URL and use Git Version Control. Paste the URL of the Scada-LTS project from below and click "Clone" button.
+
+    `https://github.com/SCADA-LTS/Scada-LTS.git`
+
+    > If there is a privilege dialog, click "Trust this project" button to load the gradle configuration.  
+    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gradle will load the dependencies and prepare project for development. (It may take a while)
+
+7. After everything loads, in Project tab, go to gradle > wrapper > gradle-wrapper.properties and change version of your gradle to 7.1.
 
 ***
 
-## Node.js [↑↑↑](#table-of-contents)
+## 3.1 Node.js [↑↑↑](#table-of-contents)
 
 1. You can check if you have any nvm or node.js installed on your PC using these commands:
    ```console
@@ -180,13 +200,40 @@ sudo usermod -a -G tty username
 
 ***
 
+## 3.2 Troubleshoot [↑↑↑](#table-of-contents)
+
+### Invalid Gradle JDK configuration found
+
+1. In IntelliJ project in top left corner, go to File > Settings.
+
+2. Type Gradle in search bar.
+
+<img src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/d4ceb448-d6f8-48d5-8cc0-25476474d95f" width="450">
+
+3. In the Gradle JVM dropdown list select correct version of JDK and press OK.
+
+### Problem with SDK
+
+e.g.:  
+<img src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/c57300f9-432b-400a-9fdb-00f149581e18" width="450">
+
+1. In IntelliJ, in Project bar right-click on Scada-LTS and select _Open Module Settings_.
+
+2. In Project Structure window on left side select _Project_.
+
+<img src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/3f138a09-2939-4c5a-9859-d1aea1c51bb1" width="450">
+
+3. Select correct version of SDK from dropdown list marked on image above and press OK.
+
 # 4. Docker Compose [↑↑↑](#table-of-contents)
+
+## 4.1 Installation [↑↑↑](#table-of-contents)
 
 To check if you have any version of docker installed, run command from below in terminal.  
 ```console
 dpkg -l | grep -i docker
 ```
-## Installing docker Compose [↑↑↑](#table-of-contents)
+## Installing Docker Compose [↑↑↑](#table-of-contents)
 1. Start with commands below to update the `apt` package index:
 ```console
 sudo apt-get update
@@ -211,17 +258,15 @@ echo \
 ```console
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 ```
-5. Install docker-compose itself with command below:  
-```console
-sudo apt install docker-compose
-```
-6. Add non-admin user to docker group use command below:  
+
+5. Add non-admin user to docker group use command below:  
 ```console
 sudo usermod -aG docker user_name
 ```
 > `user_name` is the username of user you want to be able to launch docker-compose.
 
-## Launching Docker Compose [↑↑↑](#table-of-contents)
+
+## 4.2 Launching [↑↑↑](#table-of-contents)
 
 1. Download [docker-compose.yml](https://raw.githubusercontent.com/SCADA-LTS/Scada-LTS/develop/docker-compose.yml) file to desired folder.
 
@@ -235,7 +280,7 @@ docker-compose up scadalts
 ```
 > NOTE: You have to wait for `docker-compose up database` to finish, otherwise errors may appear.
 
-## Uninstalling Docker Compose [↑↑↑](#table-of-contents)
+## 4.3 Uninstall [↑↑↑](#table-of-contents)
 
 To uninstall all files related to docker use these two commands below:
 ```console
@@ -262,13 +307,11 @@ dpkg -l | grep -i docker
 
 # 5. Tips for developers [↑↑↑](#table-of-contents)
 
-## Building the application [↑↑↑](#table-of-contents)
+To build the application on your own environment you can use Gradle. We provide example scripts that can be used inside Scada-LTS project to perform specific operations. Commands with their explanations are listed below.
 
-To build the application on your own environment you can use Gradle.We provide example scripts that can be used inside Scada-LTS project to perform specific operations. Commands with their explanations are listed below.
+## 5.1 Gradle Tasks [↑↑↑](#table-of-contents)
 
-### Gradle Tasks [↑↑↑](#table-of-contents)
-
-To run Gradle Task you have to use gradle version 7 or similar with Java version 11. It should also work on other versions but you have to change the targetVersion in build.gradle file.
+To run Gradle Task you have to use gradle version 7.1 with Java version 11. It should also work on other versions but you have to change the targetVersion in build.gradle file.
 
 | Command                         | Explanation                                                                                          |
 | ------------------------------- | ---------------------------------------------------------------------------------------------------- |
@@ -280,7 +323,8 @@ To run Gradle Task you have to use gradle version 7 or similar with Java version
 | `gradle test`                   | Launch Backend Unit Tests                                                                            |
 | `gradle scadalts-ui::testUi`    | Launch Frontend Unit Tests                                                                           |
 
-## IntelliJ plugins [↑↑↑](#table-of-contents)
+
+## 5.2 IntelliJ plugins [↑↑↑](#table-of-contents)
 
 ### Sonarlint
 

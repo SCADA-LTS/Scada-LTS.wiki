@@ -275,6 +275,24 @@ e.g.:
 
 6. Wait for the window, that is executing granting access to disapear and you are done.
 
+### Problems with file encoding 
+
+If you are getting some file encoding errors e.g.: `unmappable character (0x98) for encoding windows-1250` here is quick solution:
+
+1. In IntelliJ, go to _Help_ > _Edit Custom VM Options..._
+
+![image](https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/f01692ea-4d3b-466a-8410-27702590f84f)
+
+2. Add following line to file that just showed up:
+
+* `-Dfile.encoding=UTF-8`
+
+After editing your .vmoptions file, it should look like this:
+
+![image](https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/b0f2fa6d-e98f-439a-b6ca-d5c1198d1897)
+
+3. Restart your IntelliJ to apply the changes
+
 # 4. Docker Compose [↑↑↑][↑↑↑](#table-of-contents)
 
 ## 4.1 Installation [↑↑↑](#table-of-contents)

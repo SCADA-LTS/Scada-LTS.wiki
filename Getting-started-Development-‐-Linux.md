@@ -88,8 +88,8 @@ To install Scada-LTS go to the [linux-installer](https://github.com/SCADA-LTS/li
 
 2. On the bottom of this text file add two lines from below:
 
-    `export CATALINA_HOME="/absolute_path_to_installer/linux-installer-1.2.0/tomcat64/server"`  
-    `export JAVA_HOME="/absolute_path_to_installer/linux-installer-1.2.0/java/jdk"`
+    `export CATALINA_HOME="/absolute_path_to_installer/linux-installer/tomcat64/server"`  
+    `export JAVA_HOME="/absolute_path_to_installer/linux-installer/java/jdk"`
 
 3. After all that type in terminal:
     ```console

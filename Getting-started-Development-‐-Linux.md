@@ -46,7 +46,7 @@
 | Technology | Version | Description |
 | :--- | :---: | --- |
 | Java | 11 | Base programic language |
-| Gradle | 7.1 | Tool for building the application |
+| Gradle | 7.1/7.3 | Tool for building the application |
 | Tomcat | 9.0.75 | Servlet server for application |
 | MySQL Server | 8.0.33 | Database server for data persistence |
 | MySQL Client | DBeaver 23.1.2<br /> or newer | Database client |

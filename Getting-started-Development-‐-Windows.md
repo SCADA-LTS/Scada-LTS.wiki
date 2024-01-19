@@ -211,13 +211,13 @@ Scada installer should have created two icons on your desktop called **Start/Sto
 
 4. After everything loads, in Project tab, go to gradle > wrapper > gradle-wrapper.properties and change version of your gradle to 7.1.
 
- > NOTE: Make sure to change your indent settings to be same as on Github repository, so code will be clean and easy to read. First, locate a indent configuration button in bottom right corner of your IDE.
+5. Make sure to change your indent settings to be same as on Github repository, so code will be clean and easy to read. First, locate a indent configuration button in bottom right corner of your IDE.
 
-![image](https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/895642b9-15de-4d12-bd03-d810f0b9fcee)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![image](https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/895642b9-15de-4d12-bd03-d810f0b9fcee)
 
- > Tabs and Indents window should pop up, make sure to uncheck "Use tab character", your configuration should look like this:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tabs and Indents window should pop up, make sure to uncheck "Use tab character", your configuration should look like this:
 
-<img width="402" alt="image" src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/3f3fae3d-86c4-4aca-ae65-4cf8ec0a34f9">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img width="402" alt="image" src="https://github.com/SCADA-LTS/Scada-LTS/assets/56111976/3f3fae3d-86c4-4aca-ae65-4cf8ec0a34f9">
 
 ## 3.1 Node.js [↑↑↑](#table-of-contents)
 

@@ -34,7 +34,7 @@ This command will create a file in home directory logged user:
 
 `keytool -importcert -alias tomcat -keystore "$JAVA_HOME/lib/security/cacerts" -storepass changeit -file public.crt`
 
-on windows (cmd):
+on windows (**cmd open as administrator**):
 
 `keytool -importcert -alias tomcat -keystore "%JAVA_HOME%\lib\security\cacerts" -storepass changeit -file "%HomeDrive%%HomePath%\public.crt"`
 

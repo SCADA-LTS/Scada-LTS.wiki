@@ -1,3 +1,5 @@
+> NOTE: Set default password: changeit, if you want different ones, change the instances of changeit to your password.
+
 1. Go to home directory, and execute the command there: (if keytool not installed go to JAVA_HOME/bin, keytool included with the JRE)
 
 `keytool -keystore "$HOME/scada-lts.jks" -storepass changeit -deststoretype jks -genkeypair -keyalg RSA -alias tomcat -dname "CN=localhost, OU=Scada-LTS, O=Scada-LTS, L=Krakow , ST=Malopolskie, C=PL" -ext "SAN=DNS:localhost,IP:127.0.0.1"`

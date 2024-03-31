@@ -1,5 +1,5 @@
 
-**From version v2.7.7 we do not support the ScadaBR address. To maintain compatibility with the old Address, in case of an old configuration, you need to configure a redirection in Tomcat.**
+**From version [v2.7.7](https://github.com/SCADA-LTS/Scada-LTS/releases/tag/v2.7.7) we do not support the ScadaBR address. To maintain compatibility with the old Address, in case of an old configuration, you need to configure a redirection in Tomcat.**
 
 I managed to achieve this effect using the valve mechanism: https://tomcat.apache.org/tomcat-9.0-doc/rewrite.html and class RewriteValve from Tomcat 9: (if system Windows then change `$CATALINA_HOME` to `%CATALINA_HOME%`)
 

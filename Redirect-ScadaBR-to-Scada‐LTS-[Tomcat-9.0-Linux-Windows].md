@@ -20,7 +20,7 @@ Use flags:
 - NE (no escape) - does not escape characters if the original url contained the following characters: "%", ";" etc
 - R (redirect) - address as a "uri" and not as a "file system path"
 
-4. In the file: $CATALINA_HOME/conf/server.xml
+4. In the file: `$CATALINA_HOME/conf/server.xml`
 In the tag: `Server -> Engine -> Host`
 Added:
 

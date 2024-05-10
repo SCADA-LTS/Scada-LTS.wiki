@@ -13,7 +13,7 @@ with content (syntax is similar to the Apache server configuration):
 
 ```
 RewriteCond %{REQUEST_PATH}  ^/ScadaBR/.*$
-RewriteRule ^/ScadaBR/(.*)$ /Scada-LTS/ [L,NE,R]
+RewriteRule ^/ScadaBR/(.*)$ /Scada-LTS/$1 [L,NE,R]
 
 RewriteCond %{REQUEST_PATH}  ^/ScadaBR$
 RewriteRule ^/ScadaBR$ /Scada-LTS [R]

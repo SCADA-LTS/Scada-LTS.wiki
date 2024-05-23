@@ -15,7 +15,7 @@ FLUSH PRIVILEGES;
 3. Example:
 ```
 USE scadalts;
-CREATE USER IF NOT EXISTS 'scadalts'@'localhost' IDENTIFIED BY 'pass';
-GRANT ALL ON scadalts.* TO 'scadalts'@'localhost';
+CREATE USER IF NOT EXISTS 'scadalts_user'@'localhost' IDENTIFIED BY 'scadalts_pass';
+GRANT ALL ON scadalts.* TO 'scadalts_user'@'localhost';
 FLUSH PRIVILEGES;
 ```

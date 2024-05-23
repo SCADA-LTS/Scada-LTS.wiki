@@ -1,4 +1,4 @@
-## Added User MySQL database
+## Added User MySQL Database Server
 
 1. Creating a new database for the application, login as root and execute query:
 

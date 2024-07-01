@@ -45,3 +45,11 @@ on windows (**cmd open as administrator**):
 `keytool error: java.lang.Exception: Input not an X.509 certificate`
 
 it means the crt file is corrupted, you need to repeat step 3.
+
+6. Remove cert:
+
+`keytool -delete -noprompt -alias tomcat  -keystore "$JAVA_HOME/lib/security/cacerts" -storepass changeit -file public.crt`
+
+on windows (**cmd open as administrator**):
+
+`keytool -delete -noprompt -alias tomcat  -keystore "%JAVA_HOME%/lib/security/cacerts" -storepass changeit -file "%HomeDrive%%HomePath%\public.crt"`

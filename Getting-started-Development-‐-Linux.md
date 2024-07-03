@@ -6,8 +6,6 @@
 
 * [1.2 Configuration](#12-configuration-)
 
-    * [Environment variables](#environment-variables-)
-
     * [jSerialComm - Configuration](#jserialcomm---configuration-)
 
 [2. Database](#2-database-)
@@ -35,6 +33,10 @@
 [5. Tips for developers](#5-tips-for-developers-)  
 
 * [5.1 Gradle Tasks](#51-gradle-tasks-)
+
+    * [Logging JVM parameters](#logging-jvm-parameters-)
+
+    * [Environment variables](#environment-variables-)
 
 * [5.2 IntelliJ plugins](#52-intellij-plugins-)
 
@@ -330,6 +332,15 @@ To run Gradle Task you have to use gradle version 7.1 with Java version 11. It s
 | `gradle buildRunDebugDev`       | Build and start developer version of Scada-LTS application                                           |
 | `gradle test`                   | Launch Backend Unit Tests                                                                            |
 | `gradle scadalts-ui::testUi`    | Launch Frontend Unit Tests                                                                           |
+
+### Logging JVM parameters [↑↑↑](#table-of-contents)
+
+If you want to see what parameters is your JVM using you can add these three lines of code to build.gradle file:
+```java
+Process ipProcess = new Runtime().exec("jps -lvm");
+int exitValue = ipProcess.waitFor();
+println "JAVA__:" + ipProcess.getText()
+```
 
 
 ## 5.2 IntelliJ plugins [↑↑↑](#table-of-contents)

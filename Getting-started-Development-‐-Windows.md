@@ -38,6 +38,8 @@
 
 * [5.1 Gradle Tasks](#51-gradle-tasks-)
 
+    * [Logging JVM parameters](#logging-jvm-parameters-)
+
 * [5.2 Error: Address already in use - Solution](#52-error-address-already-in-use---terminating-openjdk-processes-)
 
 * [5.3 IntelliJ plugins](#53-intellij-plugins-)
@@ -382,6 +384,16 @@ To run Gradle Task you have to use gradle version 7 or similar with Java version
 | `gradle buildRunDebugDev`       | Build and start developer version of Scada-LTS application                                           |
 | `gradle test`                   | Launch Backend Unit Tests                                                                            |
 | `gradle scadalts-ui::testUi`    | Launch Frontend Unit Tests                                                                           |
+
+
+### Logging JVM parameters [↑↑↑](#table-of-contents)
+
+If you want to see what parameters is your JVM using you can add these three lines of code to build.gradle file:
+```java
+Process ipProcess = new Runtime().exec("jps -lvm");
+int exitValue = ipProcess.waitFor();
+println "JAVA__:" + ipProcess.getText()
+```
 
 ## 5.2 Error: Address already in use - terminating OpenJDK processes [↑↑↑](#table-of-contents)
 

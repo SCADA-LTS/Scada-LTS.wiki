@@ -71,3 +71,8 @@ To use chosen point you will need to type correct **Object type** and **Object i
 
 
 You should see that BACnet data point turned on and there is communication between Scada and BACnet device simulator, you can check what values are being recieved by using watchlists.
+
+### JSON configuration:
+[bacnet-data-point-configuration.txt](https://github.com/user-attachments/files/16233163/bacnet-data-point-configuration.txt)
+
+You can copy text from that file and import it in Import/Export menu. This is exact same configuration that was done in this tutorial.

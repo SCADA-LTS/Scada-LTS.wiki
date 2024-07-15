@@ -18,6 +18,17 @@ After installing all neccessery libraries launch BACnet device simulator:
 ```
 python .\rooms_simulator.py -a <address>
 ```
+
+
+**Launch parameters**
+``` 
+"-a", "--address", default=None, help="IPV4 address of device interface with network mask, "e.g. 10.0.0.34/24"
+"-p", "--port", default=47809, type=int, help="Port of BACnet device that will be created"
+"-di", "--deviceId", default=101, type=int, help="ID of BACnet device that will be created"
+"-st", "--sleepTime", default=0.4, type=float, help="Main loop sleep time (simulation speed)"
+"-log", "--logging", default=False, type=bool, help="Enable logging to console"
+```
+
 Where _address_ can be checked using command prompt with command:
 
 ```

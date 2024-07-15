@@ -64,15 +64,36 @@ You need to fill out the data point form with values from python script, which a
 Object type and object instance number are configured inside python script. Data type is telling us what type of data we will be getting back (int, string etc.)
 
 Two example data instances in python script:
-
-![image](https://github.com/user-attachments/assets/ca95f85c-fdc5-403c-b90a-5734b0d74a08)
-
+```
+analog_input(
+    instance=20,
+    name="RoomTwoTemperature",
+    properties={"units": "degreesCelsius"},
+    description="Room 2 Temperature",
+    presentValue=19.0,
+)
+analog_output(
+    instance=10,
+    name="RoomOneSetPoint",
+    properties={"units": "degreesCelsius"},
+    description="Room one set point",
+    presentValue=21,
+    relinquish_default=21
+)
+```
 To use chosen point you will need to type correct **Object type** and **Object instance number** in data point edit form
 
 
 You should see that BACnet data point turned on and there is communication between Scada and BACnet device simulator, you can check what values are being recieved by using watchlists.
 
 ### JSON configuration:
+
+ - Basic configuration with ona BACnet data point
+
 [bacnet-data-point-configuration.txt](https://github.com/user-attachments/files/16233345/bacnet-data-point-configuration.txt)
 
-You can copy text from that file and import it in Import/Export menu. This is exact same configuration that was done in this tutorial.
+ - Advanced configuration with 3 data points and 2 data sources (bacnet-dp-1 is following bacnet-dp-3 value, they are in the same instance but one of them is analog input(dp-1) and other is analog output (dp-3))
+
+[bacnet-three-dp-two-ds.txt](https://github.com/user-attachments/files/16234535/bacnet-three-dp-two-ds.txt)
+
+You can copy text from that file and import it in Import/Export menu.

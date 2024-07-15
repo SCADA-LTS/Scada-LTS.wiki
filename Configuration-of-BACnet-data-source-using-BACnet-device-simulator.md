@@ -90,10 +90,10 @@ You should see that BACnet data point turned on and there is communication betwe
 
  - Basic configuration with ona BACnet data point
 
-[bacnet-data-point-configuration.txt](https://github.com/user-attachments/files/16233345/bacnet-data-point-configuration.txt)
+[bacnet-simple-configuration.txt](https://github.com/user-attachments/files/16235231/bacnet-simple-configuration.txt)
 
  - Advanced configuration with 3 data points and 2 data sources (bacnet-dp-1 is following bacnet-dp-3 value, they are in the same instance but one of them is analog input(dp-1) and other is analog output (dp-3))
 
-[bacnet-three-dp-two-ds.txt](https://github.com/user-attachments/files/16234535/bacnet-three-dp-two-ds.txt)
+[bacnet-advanced-configuration.txt](https://github.com/user-attachments/files/16235233/bacnet-advanced.-.configuration.txt)
 
 You can copy text from that file and import it in Import/Export menu.

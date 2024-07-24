@@ -328,8 +328,11 @@ To run Gradle Task you have to use gradle version 7.1 with Java version 11. It s
 | `gradle war`                    | Build Scada-LTS war file                                                                             |
 | `gradle run`                    | Launch Tomcat instance                                                                               |
 | `gradle runDebug`               | Launch Tomcat instance in debug mode, ability to plug debugger into the Tomcat port and use it       |
+| `gradle buildRunDebug`          | Build and start production version of Scada-LTS application min tasks (recommended)                  |
 | `gradle buildRunDebugProd`      | Build and start production version of Scada-LTS application                                          |
 | `gradle buildRunDebugDev`       | Build and start developer version of Scada-LTS application                                           |
+| `gradle buildRunDebugProdTestUi`| Build and start production version of Scada-LTS application with Test UI                             |
+| `gradle buildRunDebugDevTestUi` | Build and start developer version of Scada-LTS application with Test UI                              |
 | `gradle test`                   | Launch Backend Unit Tests                                                                            |
 | `gradle scadalts-ui::testUi`    | Launch Frontend Unit Tests                                                                           |
 

@@ -17,6 +17,8 @@ All available possibilities, of course, you can create many objects of a given t
 
 1. Water Level: (Prefers type: numeric)
 - SLTS_waterlevel_1
+- SLTS_waterlevel_1_percentage
+- SLTS_waterlevel_1_absolute
 - SLTS_waterlevel_1_background
 
 2. Valve: (Prefers type: binary)

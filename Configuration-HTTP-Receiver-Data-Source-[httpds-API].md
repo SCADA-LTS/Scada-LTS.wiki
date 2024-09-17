@@ -54,7 +54,7 @@ The third line shows the time of the request. The time defaults to the system ti
 The remaining lines of data specify the individual parameter keys and values that were received, in the format 'key=value'.
 The listener will continue to listen for requests until 'Cancel' is pressed, or the page is unloaded.
 
-## Examples
+### Examples
 Domain names have been omitted for brevity
 
 - `httpds?__device=boilerA&temp=215.5&hum=77.4&state=running`
@@ -63,7 +63,7 @@ has the same result as
 - `httpds?__device=boilerA&__point1=temp&__value1=215.5&__pointFoo=hum&__valueFoo=77.4&__pointBar=state&__valueBar=running`
 - `httpds?presents=true&__time=20071225073000`
 
-### HTTP Responses
+## HTTP Responses
 Successful requests sent to the receiver will receive a '200 OK' response. Requests that result in errors or warnings will receive the following potential error or warning messages in the HTTP response content:
 
 - 'Time override parse error' indicating that the given time override was not correctly formatted. The request will have been processed using the system time.

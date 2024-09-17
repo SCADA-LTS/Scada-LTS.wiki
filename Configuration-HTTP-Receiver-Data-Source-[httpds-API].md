@@ -66,11 +66,12 @@ has the same result as
 ### HTTP Responses
 Successful requests sent to the receiver will receive a '200 OK' response. Requests that result in errors or warnings will receive the following potential error or warning messages in the HTTP response content:
 
-'Time override parse error' indicating that the given time override was not correctly formatted. The request will have been processed using the system time.
-'Unconsumed key' indicating that the given parameter key was not used by any HTTP receiver data point.
-'Value not found for paired point key' indicating that a parameter key specified using the '__point/__value' mechanism was not matched with a value. The parameter will not have been included in the request processing.
+- 'Time override parse error' indicating that the given time override was not correctly formatted. The request will have been processed using the system time.
+- 'Unconsumed key' indicating that the given parameter key was not used by any HTTP receiver data point.
+- 'Value not found for paired point key' indicating that a parameter key specified using the '__point/__value' mechanism was not matched with a value. The parameter will not have been included in the request processing.
 By default only the above error or warning messages are returned in the HTTP response. If you require additional content to be returned you can specify static content as the prologue (written before error and warning messages) and epilogue (written after error and warning messages). Use the following insert statements (or analogous update statements if the keys already exist) to specify your customized content:
 
-- `insert into systemSettings (settingName, settingValue) values ('httpdsPrologue', 'my prologue content')`
-- `insert into systemSettings (settingName, settingValue) values ('httpdsEpilogue', 'my epilogue content')`
+`insert into systemSettings (settingName, settingValue) values ('httpdsPrologue', 'my prologue content')`
+
+`insert into systemSettings (settingName, settingValue) values ('httpdsEpilogue', 'my epilogue content')`
 

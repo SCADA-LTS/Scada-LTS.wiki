@@ -36,7 +36,6 @@ Requests are delivered using normal HTTP parameterized request formats. When usi
 Point values can be specified in two ways. The first is with the 'pointName=pointValue' format. The second is by providing the key and value as two separate parameters using the key prefixes '__point' and '__value'. For example, '__pointFoo=pointName&__valueFoo=pointValue' (collated by matching the 'Foo' that follows the prefix) has the same effect as 'pointName=pointValue'.
 
 The order in which parameters are provided in the request is not significant.
-
 The following special parameter keys are recognized. Note that all begin with two underscores. All are optional.
 
 Timestamps can be represented in multiple ways. If a timestamp is detected (i.e. is not empty), Mango will attempt to parse it first in the format "yyyyMMddHHmmss", then "yyyy-MM-dd'T'HH:mm:ss'Z'", and finally as a UTC millisecond count since midnight on Jan 1, 1970. (See the "Date/time formats" documentation for more information.)

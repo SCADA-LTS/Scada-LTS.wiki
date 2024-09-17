@@ -28,6 +28,7 @@ A 'mask' is an IP address that may include wild cards ('*') or number ranges. IP
 - Authentication Basic;
 
 It may also turn out that it will be necessary to add a JVM parameter in tomcat/bin/setenv (.sh in linux, or .bat in windows):
+
 `-Djava.net.preferIPv4Stack=true`
 
 ### **Request parameters**

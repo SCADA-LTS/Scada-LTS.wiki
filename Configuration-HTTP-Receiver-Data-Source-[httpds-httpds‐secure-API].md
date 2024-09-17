@@ -23,7 +23,7 @@ A 'mask' is an IP address that may include wild cards ('*') or number ranges. IP
 - Authentication Basic;
 
 ### **Communication by HTTPS**
-- Instead of httpds, use httpds-secure endpoint;
+- Instead of **httpds**, use **httpds-secure** endpoint;
 - Works with any logged in user;
 - Authentication Basic;
 

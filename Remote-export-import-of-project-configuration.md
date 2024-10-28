@@ -35,7 +35,7 @@ Be careful because the import delete all data from the database, and insert new 
 - If you break something in the database, following these steps correctly gives you the opportunity to fix it.
 Another way is to delete the entire database and create a new one, then the Application will reinitialize the structures in the database, but this will only restore the default structures and allow you to log in to the application as admin;
 
-For export:
+## Export by REST API:
 1. Login: 
 
 `curl -d "username=admin&password=admin&submit=Login" **-c cookies** http://localhost:8080/Scada-LTS/login.htm`

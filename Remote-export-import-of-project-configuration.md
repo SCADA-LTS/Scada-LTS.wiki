@@ -38,8 +38,8 @@ Another way is to delete the entire database and create a new one, then the Appl
 ## Export by REST API:
 1. Login: 
 
-`curl -d "username=admin&password=admin&submit=Login" **-c cookies** http://localhost:8080/Scada-LTS/login.htm`
+`curl -d "username=admin&password=admin&submit=Login" -c cookies http://localhost:8080/Scada-LTS/login.htm`
 
 2. Export: 
 
-`curl -L **-b cookies** --output project.zip http://localhost:8080/Scada-LTS/api/export/config/with-images/`
+`curl -L -b cookies --output project.zip http://localhost:8080/Scada-LTS/api/export/config/with-images/`

@@ -1,4 +1,14 @@
-## Use 'Import/Data' feature - Incremental data import - recommended
+## Export by REST API:
+
+1. Login: 
+
+`curl -d "username=admin&password=admin&submit=Login" -c cookies http://localhost:8080/Scada-LTS/login.htm`
+
+2. Export: 
+
+`curl -L -b cookies --output project.zip http://localhost:8080/Scada-LTS/api/export/config/with-images/`
+
+## Import use 'Import/Data' feature - Incremental data import - recommended
 
 1. Login as admin, then created file cookies: 
 
@@ -8,7 +18,7 @@
 
 `curl 'http://localhost:8080/Scada-LTS/dwr/call/plaincall/EmportDwr.importData.dwr' -X POST -b cookies --data-raw $'callCount=1\npage=/Scada-LTS/import_project.htm\nhttpSessionId=\nscriptSessionId=D15BC242A0E69D4251D5585A07806324697\nc0-scriptName=EmportDwr\nc0-methodName=importData\nc0-id=0\nc0-param0=string:`**data_json_encoded**`\nbatchId=8\n'`
 
-## Use 'Import Project' feature - Importing a full project - not recommended
+## Import use 'Import Project' feature - Importing a full project - not recommended
 It is important here to generate a cookie file that will be used in requests, and upload a configuration file that we want to import:
 1. Login as admin: 
 
@@ -205,12 +215,3 @@ body:
     "settable": true
 }
 ```
-
-## Export by REST API:
-1. Login: 
-
-`curl -d "username=admin&password=admin&submit=Login" -c cookies http://localhost:8080/Scada-LTS/login.htm`
-
-2. Export: 
-
-`curl -L -b cookies --output project.zip http://localhost:8080/Scada-LTS/api/export/config/with-images/`

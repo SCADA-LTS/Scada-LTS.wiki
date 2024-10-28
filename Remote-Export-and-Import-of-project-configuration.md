@@ -215,3 +215,7 @@ body:
     "settable": true
 }
 ```
+
+## Import by SOAP Services:
+
+[MORE](https://github.com/SCADA-LTS/Scada-LTS/wiki/Integration-with-SOAP-services)

@@ -52,7 +52,7 @@
 | Tomcat | 9.0.75 | Servlet server for application |
 | MySQL Server | 8.0.33 | Database server for data persistence |
 | MySQL Client | DBeaver 23.1.2<br /> or newer | Database client |
-| Node.js | 22.9.0 | JavaScript runtime for New UI |
+| Node.js | [22.9.0](https://nodejs.org/download/release/v22.9.0/) | JavaScript runtime for New UI |
 | Git | 2.17.1 | Version control for source code |
 | Linux | Ubuntu-based | Operating system |
 

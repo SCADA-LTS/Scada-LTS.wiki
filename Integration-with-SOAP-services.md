@@ -19,10 +19,6 @@ The default password for soap-services user can be changed after logging in to t
 
 ![soap](https://user-images.githubusercontent.com/35842300/205700399-20c363f2-1e26-40d8-a382-f5d1adf1026e.png)
 
-***
-
-## Example use
-
 To edit values of your data points use writeStringData end point. For example:
 
 ![Image](https://github.com/user-attachments/assets/64b5dd73-7a3e-46f1-9889-d2192cd54b2f)

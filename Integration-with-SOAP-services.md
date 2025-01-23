@@ -18,3 +18,19 @@ https://localhost:8443/Scada-LTS/services/API?wsdl
 The default password for soap-services user can be changed after logging in to the administrator, in the Users tab, find the soap-services user, enter the new password in the password field and click "save".
 
 ![soap](https://user-images.githubusercontent.com/35842300/205700399-20c363f2-1e26-40d8-a382-f5d1adf1026e.png)
+
+***
+
+## Example use of SOAP API
+
+To edit values of your data points use writeStringData end point. For example:
+
+![Image](https://github.com/user-attachments/assets/64b5dd73-7a3e-46f1-9889-d2192cd54b2f)
+
+- vo:itemName = name of your data point
+- vo:dataType = Java data type not Scada data type, DOUBLE will do in most cases
+- vo:value = value you want your data point to be set at
+
+For quality and timestamp you can use readData and check what are the parameters of point you want to modify:
+
+![Image](https://github.com/user-attachments/assets/01903455-05d8-48b8-b895-122ec7df1f17)

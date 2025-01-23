@@ -21,7 +21,7 @@ The default password for soap-services user can be changed after logging in to t
 
 ***
 
-## Example use of SOAP API
+## Example use
 
 To edit values of your data points use writeStringData end point. For example:
 

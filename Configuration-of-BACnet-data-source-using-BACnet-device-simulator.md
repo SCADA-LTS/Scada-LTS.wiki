@@ -2,14 +2,14 @@
 
 We can use simple Python scirpt that will simulate BACnet device and our Scada's data source will be able to communicate with it and read some values:
 
-https://github.com/Kretiss/BACnet-simulator/blob/main/rooms_simulator.py
+[rooms_simulator.txt](https://github.com/user-attachments/files/18887235/rooms_simulator.txt)
 
 Put freshly downloaded python script in any folder and launch it using bash/command prompt or powershell with these lines:
 
 First you will have to install some BACnet libraries for python:
 
 ```bash
-pip install BAC0
+pip install BAC0==21.12.3
 pip install pytz
 ```
 

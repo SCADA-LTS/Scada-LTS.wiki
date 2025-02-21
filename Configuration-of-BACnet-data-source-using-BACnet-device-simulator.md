@@ -16,7 +16,7 @@ pip install pytz
 After installing all neccessery libraries launch BACnet device simulator:
 
 ```
-python .\rooms_simulator.py -a <address>
+python .\rooms_simulator.py -a 127.0.0.1
 ```
 
 
@@ -29,39 +29,17 @@ python .\rooms_simulator.py -a <address>
 "-log", "--logging", default=False, type=bool, help="Enable logging to console"
 ```
 
-Where _address_ can be checked using command prompt with command:
-
-```
-ipconfig -all
-```
-
-After using that  command look for your main network adapter and check Local Ipv4 address:
-
-![image](https://github.com/user-attachments/assets/6823c18e-be4d-4537-bc60-4aa6c2f7e8a5)
-
-Address in red square is the one you should use.
-
 ### 2. Setting up BACnet data source in Scada-LTS
 
-For configuration you will need a broadcast address of your local network, take Ipv4 address and Subnet mask from your _ipconfig_ and use them on this website to check your broadcast address:
+Example data source properties configuration:
 
-https://www.calculator.net/ip-subnet-calculator.html
+![image](https://github.com/user-attachments/assets/0a61c382-a736-4dbe-a7dc-c7153a44e6d8)
 
-When you got everything you need we can start creating BACnet I/P data source in Scada-LTS.
+As for data points, device object list can be used:
 
-As for properties:
+![image](https://github.com/user-attachments/assets/1c43b3d2-3a7f-4e02-991b-f6cf99e76154)
 
-![image](https://github.com/user-attachments/assets/4eb72687-afdf-498a-8f27-17044eca963d)
-
-You will have to change broadcast address for one you got. You can change both timeouts for something smaller. For ports you will have to choose something that is not taken already. 
-
-As for data points:
-
-![image](https://github.com/user-attachments/assets/d48c61cd-8e80-42f6-8f0f-760b09052e9e)
-
-You need to fill out the data point form with values from python script, which are remote device IP, remote device port, remote device instance number (device instance(id): ).
-
-Object type and object instance number are configured inside python script. Data type is telling us what type of data we will be getting back (int, string etc.)
+After filling **Remote device IP**, **Remote device port**, **Remote device instance number** and pressing Send object list request, a list of BACnet objects which our server in containing will show up. From this level you can press ![image](https://github.com/user-attachments/assets/71fd52ae-561f-4ad2-bf8f-5bcda718329e) and data point creation form will fill automatically to handle this specific point.
 
 Two example data instances in python script:
 ```

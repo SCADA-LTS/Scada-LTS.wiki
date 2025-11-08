@@ -198,9 +198,9 @@ sudo usermod -a -G tty username
    ```console
     nvm --verison
    ```
-3. When everything went succesfull we can install chosen version of Node.js with command below:    
+3. When everything went succesfull we can install chosen version of [Node.js](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development-%E2%80%90-Windows#current-technology-stack-table) with command below:    
    ```console
-    nvm install v14.20.1
+    nvm install v[number_version]
    ```
 4. To make sure that correct version of node is installed type:    
    ```console

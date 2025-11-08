@@ -225,7 +225,7 @@ Scada installer should have created two icons on your desktop called **Start/Sto
 
 To install Node.js on Windows:
 
-1. Download Node.js v14.20.1 intaller from this website: https://nodejs.org/dist/v14.20.1/node-v14.20.1-x64.msi
+1. Download Node.js intaller from this website [Node.js](https://github.com/SCADA-LTS/Scada-LTS/wiki/Getting-started-Development-%E2%80%90-Windows#current-technology-stack-table)
 
 2. Launch installer, choose install location.
 

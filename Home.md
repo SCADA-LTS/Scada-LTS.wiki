@@ -59,7 +59,6 @@ If you do not want to create everything from scratch there is attached "Zip" fil
 # Social channels
 [<img alt="Youtube" src="https://img.shields.io/badge/Scada%20LTS%20-%23FF0000.svg?&style=for-the-badge&logo=YouTube&logoColor=white"/>](https://www.youtube.com/channel/UCpdS61DC09NDlA11k5lfriQ)
 [<img alt="Facebook" src="https://img.shields.io/badge/Facebook%20-%231877F2.svg?&style=for-the-badge&logo=Facebook&logoColor=white"/>](https://www.facebook.com/pg/ScadaLTS/posts/)
-[<img alt="Stack Overflow" src="https://img.shields.io/badge/-Stack%20overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white"/>](https://stackoverflow.com/questions/tagged/scadalts)
 
 If you have any question about Scada-LTS feel free to ask on [GitHub Discussions](https://github.com/SCADA-LTS/Scada-LTS/discussions).  
 We have a community that has developed and implemented ScadaBR and for sure will try to help you if you have any issue or questions. We will try to solve your problems and suggest the best solutions. 

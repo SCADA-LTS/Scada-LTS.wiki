@@ -1,6 +1,6 @@
 <img src="https://github.com/user-attachments/assets/d06d59a1-0162-4b22-993e-8f9a8d5b638c" width=30% height=30%>
 
-Open Source project for Supervisory Control and Data Acquisiton system. It is an Web-based, multi-platform solution to build your own SCADA environment. 
+Open Source project for Supervisory Control and Data Acquisiton system. It is an Web-based, multi-platform solution to build your own SCADA environment.[SCADA Wiki Getting_Started](https://scadawiki.abilit.eu/mediawiki/index.php/Getting_Started)
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/SCADA-LTS/Scada-LTS?include_prereleases&label=Latest%20Scada-LTS%20release&style=for-the-badge)](https://github.com/SCADA-LTS/Scada-LTS/releases)
 ![GitHub Release Date](https://img.shields.io/github/release-date/SCADA-LTS/Scada-LTS?style=for-the-badge)
@@ -8,7 +8,6 @@ Open Source project for Supervisory Control and Data Acquisiton system. It is an
 [<img alt="Docker" src="https://img.shields.io/badge/Scadalts%20docker%20-%230db7ed.svg?&style=for-the-badge&logo=docker&logoColor=white"/>](https://hub.docker.com/r/scadalts/scadalts)
 [![Docker Image Size (tag)](https://img.shields.io/docker/image-size/scadalts/scadalts/siv_dev?color=%232496ed&label=Size&style=for-the-badge)](https://hub.docker.com/r/scadalts/scadalts)  
 ![Scada-LTS GH Actions Workflow](https://github.com/SCADA-LTS/Scada-LTS/actions/workflows/build.yml/badge.svg)
-
 
 # Quick start
 Works on:  
@@ -59,8 +58,10 @@ If you do not want to create everything from scratch there is attached "Zip" fil
 # Social channels
 [<img alt="Youtube" src="https://img.shields.io/badge/Scada%20LTS%20-%23FF0000.svg?&style=for-the-badge&logo=YouTube&logoColor=white"/>](https://www.youtube.com/channel/UCpdS61DC09NDlA11k5lfriQ)
 [<img alt="Facebook" src="https://img.shields.io/badge/Facebook%20-%231877F2.svg?&style=for-the-badge&logo=Facebook&logoColor=white"/>](https://www.facebook.com/pg/ScadaLTS/posts/)
+[<img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white"/>](https://www.linkedin.com/company/abil'i.t./)
 
-If you have any question about Scada-LTS feel free to ask on [GitHub Discussions](https://github.com/SCADA-LTS/Scada-LTS/discussions).  
+
+If you have any question about Scada-LTS feel free to ask on [GitHub Discussions](https://github.com/SCADA-LTS/Scada-LTS/discussions) or ask us directly on Community email <info@Scada-LTS.org> or Commercial email <info@Scada-LTS.com>..  
 We have a community that has developed and implemented ScadaBR and for sure will try to help you if you have any issue or questions. We will try to solve your problems and suggest the best solutions. 
 
 Video tutorials with example Scada-LTS configuration will be available on our [YouTube channel](https://www.youtube.com/watch?v=CMleh636cMU&list=PLcDTNW9LNZVXGB7hJdRiNn7eRSsdXVoKr).  
@@ -93,5 +94,14 @@ To keep our project clean we introduced some rules that should be obey. They are
 - [Merge conflicts](https://github.com/SCADA-LTS/Scada-LTS/wiki/Rules-of-fixing-the-conflicts-in-ScadaLTS.)
 - [Unit tests rules](https://github.com/SCADA-LTS/Scada-LTS/wiki/Rules-of-writing-unit-tests-in-ScadaLTS)
 
+
 # Authors
-[Our team](https://github.com/SCADA-LTS/Scada-LTS/wiki/The-Team) tries to provide the best user experience while you are using this application. This application is still under development but it main business core is ready to be deployed. We are fixing the bugs and we are trying to implement a new User Interface that will be intuitive, fast and reliable. 
+
+SCADA-LTS has been developed since 2015 by the [SCADA-LTS team](https://github.com/SCADA-LTS/Scada-LTS/wiki/The-Team) on behalf of [Abil'I.T.](https://abilit.eu/index.php/home/), with the support and contributions of the open-source community.
+
+The project is under continuous development, with a strong focus on stability, security, multipurpose usability, and long-term maintainability. Our goal is to provide a reliable, extensible, and production-ready Open Source SCADA platform for industrial automation, monitoring, data acquisition, and operational telemetry.
+
+SCADA-LTS can also be used as an independent second source of truth in sandboxed or isolated deployments, supporting cyber-alarm functionality, emergency operation scenarios, and additional operational visibility for critical environments.
+
+We continuously improve SCADA-LTS by modernizing the codebase, fixing bugs, addressing security issues, improving documentation, and extending the platform to meet real-world operational and security needs.
+We welcome industrial community participation in shared development projects, including community-driven funding or crowdfunding initiatives for features and improvements that benefit the wider SCADA-LTS ecosystem.

@@ -58,7 +58,7 @@ If you do not want to create everything from scratch there is attached "Zip" fil
 # Social channels
 [<img alt="Youtube" src="https://img.shields.io/badge/Scada%20LTS%20-%23FF0000.svg?&style=for-the-badge&logo=YouTube&logoColor=white"/>](https://www.youtube.com/channel/UCpdS61DC09NDlA11k5lfriQ)
 [<img alt="Facebook" src="https://img.shields.io/badge/Facebook%20-%231877F2.svg?&style=for-the-badge&logo=Facebook&logoColor=white"/>](https://www.facebook.com/pg/ScadaLTS/posts/)
-[<img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white"/>](https://www.linkedin.com/company/abil'i.t./)
+[<img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=Linkedin&logoColor=white"/>](https://www.linkedin.com/company/abil'i.t./)
 
 
 If you have any question about Scada-LTS feel free to ask on [GitHub Discussions](https://github.com/SCADA-LTS/Scada-LTS/discussions) or ask us directly on Community email <info@Scada-LTS.org> or Commercial email <info@Scada-LTS.com>..  

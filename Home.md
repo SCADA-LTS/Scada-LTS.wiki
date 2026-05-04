@@ -1,6 +1,6 @@
 <img src="https://github.com/user-attachments/assets/d06d59a1-0162-4b22-993e-8f9a8d5b638c" width=30% height=30%>
 
-Open Source project for Supervisory Control and Data Acquisiton system. It is an Web-based, multi-platform solution to build your own SCADA environment.[SCADA Wiki Getting_Started](https://scadawiki.abilit.eu/mediawiki/index.php/Getting_Started)
+Open Source project for Supervisory Control and Data Acquisiton system. It is an Web-based, multi-platform solution to build your own SCADA environment. [SCADA-LTS Wiki Getting_Started](https://scadawiki.abilit.eu/mediawiki/index.php/Getting_Started)
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/SCADA-LTS/Scada-LTS?include_prereleases&label=Latest%20Scada-LTS%20release&style=for-the-badge)](https://github.com/SCADA-LTS/Scada-LTS/releases)
 ![GitHub Release Date](https://img.shields.io/github/release-date/SCADA-LTS/Scada-LTS?style=for-the-badge)
